@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-016｜Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>框架型</li><li>行业：通用（跨行业）</li><li>模式：大厂 FDE 团队驻场</li><li>强项环节：③定方案 ⑤开发交付</li></ul>
+    <h1>FDE-016｜Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>81</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">海外榜第 2</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：Gergely Orosz（@GergelyOrosz，The Pragmatic Engineer 主笔）《What are Forward Deployed Engineers, and why are they so in demand?》，2025-08-12 发表于 newsletter.pragmaticengineer.com，付费长文，2026 年 11 月改免费并补 2026 年演变。原文：https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers</li>
+<li><strong>可信度</strong>：三位具名一手信源直接访谈——Colin Jarvis（OpenAI FDE 负责人）、Leo Mehr（Ramp FDE 负责人）、Anjor Kanekar（Palantir 7 年 FDE）；作者为 Substack 软件工程类第一 newsletter 主笔，自述读者超 100 万。但薪酬数字为 Levels.fyi 个别案例、“需求 4 倍”为引用的二手数据，均未独立核验；正文主体写于 2025 年 8 月，OpenAI 团队规模等数字可能已过时</li>
+<li><strong>类型</strong>：框架型（兼拼图型）——不是单一项目复盘，是三家公司（Palantir / OpenAI / Ramp）口述拼成的 FDE 角色全景 + 定义、边界与职业路径框架。按 FDE-001（框架型）的先例收录，成色高于 FDE-001：有具名信源、有两家公司的真实交付过程、有可抄的方法</li>
+<li><strong>分类</strong>：框架型 ｜ 行业：通用（跨行业）｜ 模式：大厂 FDE 团队驻场 ｜ 强项环节：③定方案 ⑤开发交付 ｜ 榜单评分：81 · A（海外榜第 2），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>这篇是目前公开资料里把 FDE 讲得最全的一篇：Palantir 起源的 Delta、OpenAI 的三段式（scoping → validation → delivery，先建 eval 再谈上线）、Ramp 的四条工作原则（Always Be Scoping、Generalize、Do more、客户赢才算赢），再加上 FDE 和解决方案架构师、Agent Engineer 的边界、以及薪酬与职业天花板。2026 年 11 月作者补的 4 条更新才是对求职者最有用的部分：现在招的基本全是 AI-native FDE，但多数公司的 FDE 已经很少反哺核心平台，角色越来越像“AI 版解决方案架构师 + 产品工程师”的合体。</p>
+</section><section class="content-section"><h2>2026 年 11 月更新（作者免费开放时新补，读正文前先读这 4 条）</h2>
+<ul>
+<li><strong>招的全是 AI-native FDE</strong>：除了极少数例外，招 FDE 的公司都是卖 AI 产品的，需要 FDE 把 AI 产品接进企业——大量 plumbing 工作、建新 workflow、教客户工程团队什么是 AI-native 工程。</li>
+<li><strong>多数 FDE 不再反哺平台</strong>：2025 年原文讲的 OpenAI、Ramp 那种“FDE 回核心产品团队贡献代码”，到 2026 年在多数招 FDE 的公司里很少发生。</li>
+<li><strong>角色正在向 SA 靠拢</strong>：在很多 2026 年的招聘里，FDE 越来越像“AI-pilled 解决方案架构师 + 产品工程师”的合体，和 2025 年原文里跟 SE 的鲜明区别比，差异在缩小。</li>
+<li><strong>对想拿 AI 实战经验的人是捷径</strong>：这个角色对资深工程师不算最光鲜，但对困在没什么 AI 活的岗位上的人，是极 hands-on 接触新技术与新 workflow 的办法。作者原话：这是极少数初创公司招人都招得吃力的岗位。</li>
+</ul>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li><strong>Ramp 的第一原则就是选场景：Always Be Scoping</strong>。客户说想建某个东西，先深挖细节再动手——很多时候发现客户改改现有流程或工具就能跑通，一行代码都不用写。Leo Mehr 原话：多问两个问题，经常能省下几天工程量。这是 Ramp 全队“最重要的一条指导原则”。</li>
+<li><strong>OpenAI 的 scoping 只有几天，但做三件事</strong>：到客户现场坐下来，和用户一起画流程、找价值最大的地方、用合成数据做原型、白板上排优先级。先定“什么最值得做”，再谈怎么做。</li>
+<li><strong>选什么的判断正在变成核心能力</strong>：Leo 的判断是，LLM 让“建出来”变容易了，值钱的是“知道建什么”——而知道建什么，只能靠离客户足够近。作者的推论：客户知情的产品开发（customer-informed product development）可能成为厂商之间最大的差异点。</li>
+<li><strong>选场景未披露</strong>：三家公司各自的立项拍板流程、ROI 门槛、拒绝客户的标准，来源未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li><strong>嵌进客户团队是这个岗位的定义本身</strong>：OpenAI 招聘文案原话是“embed with customers, understand their domain, and co-develop solutions”。Palantir 的 FDE 约 25% 时间在客户现场，医疗 AI 公司 Commure 估计最高到 50%。</li>
+<li><strong>摸现场的极端形态在 Palantir</strong>：工业 AI 公司 Matta 要求 FDE“在工厂车间里 scope 方案”；Anjor 在 Palantir 时在空客总装线上干活，同事们还进过 airgapped（物理隔离）环境。作者的判断：传统大企业内部官僚、“不是我的活”的心态，才是 FDE 存在的理由——派一个不知道内部官僚的“创业心态”工程师进去，只问“怎么才能跑通”。</li>
+<li><strong>Palantir FDE 的一周长这样（2019 年两位 FDE 自述）</strong>：Dyon（阿布扎比）每周几天在客户现场，一部分时间开会、一部分时间监控、调试、部署、配置软件；回办公室写小改动、审 PR、调研规划；其余时间是邮件、视频会和内部沟通。G.M.（圣保罗）则是这个月像普通工程师写代码，下个月全在跟客户 scope 未来项目。</li>
+<li><strong>摸现场未披露</strong>：三家公司的现场调研模板、访谈提纲、老系统盘点方法，来源未披露。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li><strong>OpenAI 的三段式里，定方案在第二段：validation</strong>。先不急着交付，先回答“我们 scope 的东西，是不是对客户最有价值的事”。定下来之后做三件事：和用户一起建 eval（LLM 应用的质量检查）、把标注流程规模化、按 eval 爬坡（hill-climb）优化模型，最后出一份“eval 表现 vs 目标”的终版报告。</li>
+<li><strong>先验证再交付是反直觉的，理由是现实经常打脸 scope</strong>：Colin 原话，客户描述的 scope 与数据/系统的地面真相经常对不上，所以要“先快速证明哪堵墙撞不破，再把 scope 调到在硬约束下最有用的事上”。</li>
+<li><strong>最小闭环的口径在 OpenAI 是“能端到端跑通的最小单元”</strong>：交付阶段盯的是最小的、能出端到端方案或 demo 的单元，不是功能清单。</li>
+<li><strong>Salesforce 的 Senior FDE 招聘列了 10 条期望</strong>：推动可衡量的结果、建变革性 AI 方案、做定制 agentic AI、拥有数据配置与集成全生命周期、主动清除技术 blocker、推动 Agentforce 创新、做可信战略伙伴、深度调试与根因分析、快速原型迭代、落地最佳实践。作者评价：这张清单看起来和资深工程师的隐性期望差不多。</li>
+<li><strong>定方案未披露</strong>：已签字的 POC 边界与验收标准、eval 不达标时的 scope 调整实例（除语音客户一例外），来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li><strong>SA 与 FDE 的分水岭就在数据与集成这一环</strong>：Solutions Architect 通常拿客户给的匿名化或离线数据切分，在己方复现 pipeline、调优后再把做法交还客户；FDE 是直接在客户基础设施上写代码、用客户的工具链交付。</li>
+<li><strong>语音客户的 eval 闭环是本篇数据环节最实的例子</strong>：OpenAI 某语音客户做呼叫中心自动化，FDE 先给语音模型建 eval，模型表现不够、客户不愿部署；FDE 团队把数据带回研究部门一起改进语音场景表现，客户成为第一个部署进阶方案的生产客户，OpenAI 的 Realtime API 也因此改进。客户拿到更强的能力，OpenAI 拿到真实场景的改进——双赢。</li>
+<li><strong>数据与集成未披露</strong>：三家公司的脏数据处理、权限与合规、接口打通细节，来源基本未披露；这是本篇 7 环节里最薄的一环。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li><strong>交付的完成标准在 OpenAI 是两条</strong>：应用已进生产，并且在 eval 上持续保持表现。不是 demo 跑通就算交付。</li>
+<li><strong>Ramp 的飞轮是本篇开发交付的招牌案例</strong>：某国防科技 scaleup 是政府承包商，报销有复杂的政府账务要求；Ramp FDE 团队为其建了“per diem（每日固定津贴）报销抽象”，这套抽象后来被其他 Ramp 客户复用。作者点题：这正是 FDE 团队要的飞轮——为一个客户做的定制，以能扩展平台能力的方式做出来。</li>
+<li><strong>Ramp 的第二原则就是防“定制泥潭”：Generalize</strong>。不要给每个客户都建一次性东西，尤其不要因此增加产品复杂度；目标是建可复用的正确抽象，而不是一个核心平台拖着一堆“触手”（每个触手是某一个客户的逻辑、一堆面条代码），作者配图标题就叫“别做章鱼”。</li>
+<li><strong>FDE 对核心产品的贡献有实锤也有边界</strong>：OpenAI 的 FDE 团队是 Agents SDK 的重要贡献者——前身是 SA 团队为降低客户接 Agent 的门槛做的 Swarm 框架，现已演进为 OpenAI Agents SDK。但 2026 年更新已说明，多数公司里这种反哺很少发生，引用时要按 2026 口径，不要只引 2025 年的例子。</li>
+<li><strong>开发交付未披露</strong>：模型选型对比、Agent/RAG 工具链细节、调优参数，来源未披露。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li><strong>上线采用的衡量标准在 Ramp 不是功能数，是客户成功</strong>：第四原则“We win when our customers win”——成功不按帮公司发了多少功能算，按让客户多成功算；有时候是工程活，有时候“出乎意料地几乎不涉及工程”。</li>
+<li><strong>Ramp 的第三原则是节奏：Do more</strong>。离客户越近，需求越灵活不确定、反馈越关键，保持高节奏快速迭代；完美是好的敌人，增量进展减少折腾、增加动量。</li>
+<li><strong>Palantir FDE 的自我管理是“会说不”</strong>：一位 FDE 原话，限制参会的方法是每件事都问“这必须开会吗，我必须在场吗”——多数人也这样做，所以每个参加的会都是有效时间。</li>
+<li><strong>上线采用未披露</strong>：三家公司的客户培训、用户习惯改造、组织阻力、采用率数字，来源未披露。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li><strong>Ramp 的 FDE 团队本身就是“利润中心”</strong>：约 15 人，计划扩到约 20 人；影响与收入直接挂钩，被视为利润中心而非成本中心。团队按 pod 组织：一位 4–15 年经验的 lead 带更 junior 的成员，也因此能招应届生进 FDE 岗、与资深/Staff 级 FDE 配对。</li>
+<li><strong>扩单的组织形态是“往新 segment 长”</strong>：Ramp 从企业级 PMF 做到向医疗、政府等新 segment 扩展；FDE 团队 15 人里 6 人是前创始人，其中 3 人是 YC 背书公司的创始人——作者标注这是罕见的人才密度。</li>
+<li><strong>迭代扩单未披露</strong>：续费率、扩到其他部门的复制路径、单个客户的长期收入数字，来源未披露。</li>
+</ul>
+</section><section class="content-section"><h2>FDE 与相邻岗位的边界（本篇最值得面试时直接用的三段区分）</h2>
+<ul>
+<li><strong>FDE vs Solutions Architect / Solutions Engineer</strong>：SA 是顾问型，很少在客户基础设施上写代码，通常拿匿名化/离线数据做 MVP 或 PoC；FDE 是 hands-on，直接在客户 infra 上写代码、用客户工具交付。OpenAI 内部做过一个决定：FDE 角色创立三个月后客户需求暴增，是否把它变成“专业服务”大规模卖？最后决定不做 mass market 服务——FDE 只对接最能推动其研究与产品方向的客户，要挑“问题会把模型能力边界往外推”的客户。</li>
+<li><strong>FDE vs Agent Engineer</strong>：Sierra（卖白标客服 AI Agent 的公司，产品叫 Agent OS）2024 年左右引入 Agent Engineer，帮客户把 Agent 平台接进自己的技术栈与 workflow；要求 LLM、向量数据库、提示工程、Agent 架构、编排引擎等 AI 工程基础。作者结论：AI 方向的 FDE 和 Agent Engineer 几乎是同一个角色。</li>
+<li><strong>作者总结的三类 FDE</strong>：①嵌进传统公司/政府机构的（Palantir 式）；②AI 厂商里的 Agent Engineer（OpenAI、Sierra 式）；③B2B scaleup 里帮大客户深度集成平台、同时反哺平台的（Ramp 式）。三类名字相同，干的活与考核方式不同，面试前先问清对方是哪一类。</li>
+</ul>
+</section><section class="content-section"><h2>招什么人、给多少钱、往哪走（第 7 节，面试准备直接抄）</h2>
+<ul>
+<li><strong>Ramp 招人的三条硬标准</strong>：① Drive 与工作 ethic——他们观察到这是 FDE 成功“唯一最好的预测指标”，信条是 Alexander Wang（Meta 首席 AI 官，前 Scale AI CEO）的“Hire people who give a shit”；②工程基本功——不只会写代码，要会写好软件；③客户同理心与沟通——会问澄清问题、会 scope，对客户做的事真感兴趣。</li>
+<li><strong>四类“好苗子”信号（作者提醒：没有也不代表不行）</strong>：大学 TA/社团 leader 经历；服务导向（面试里找“帮别人/帮别的团队”的经历）；创始人背景（像小团队里的 founding CTO，不只关心技术、更关心对客户的影响）；早期创业公司背景（工作形态最像）。</li>
+<li><strong>薪酬口径（Levels.fyi 个别案例，未独立核验）</strong>：FDE 薪酬大概与软件工程师持平或略低。Scale.ai（已被 Meta 收购）中级 FDE L4、华盛顿特区，总包 $286K（底薪 $185K + 每年股票 $91K）；Windsurf（已被 Google 收购）中级 FDE、山景城，总包 $185K（底薪 $180K + 每年股票 $5K，作者标注股票低得反常）；Commure 入门级 FDE、山景城，总包 $160K（底薪 $135K + 每年股票 $25K）。作者判断：越资深越接近同级软件工程师，但很少有公司招 Staff 级 FDE、甚至不知道怎么招。</li>
+<li><strong>职业路径</strong>：Ramp 沿用软件工程师职级阶梯——初级重执行，Senior/Staff 变成产品经理与工程师的混合体；将来可能单独立阶梯。Palantir 则是“扁平头衔下自己长职业”：7 年 FDE Anjor 称，有人长成 Foundry 与 Gotham 产品负责人、有人管医疗/医药/金融等大垂直行业、有人管大客户、有人做专家型 IC。最常见的“毕业”去向是创业——很多 Palantir 前 FDE 出去创办了公司；反过来 Ramp 也招了好几位前创始人做 FDE。Leo 预期 Ramp 的 FDE 干 2–4 年后，很多人会去创业。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（口径已注明）</h2>
+<ul>
+<li>需求暴涨 4 倍：FDE 职位列表 12 个月内增长 4 倍——引自 Lenny's Newsletter《State of the tech job market》，二手转述，未独立核验；评论区已有读者追问是按招聘口径还是按岗位数算的，原文未给答案</li>
+<li>a16z 称 FDE 为“the hottest job in tech”（2025 年 6 月 X 帖，作者自引）</li>
+<li>OpenAI FDE 团队：2025 年初从 2 人起步，至成文时 10+ 人，分布在纽约、旧金山、都柏林、伦敦、慕尼黑、巴黎、东京、新加坡 8 个城市（2025 年 8 月口径，可能已过时）</li>
+<li>Ramp FDE 团队：约 15 人，计划扩到约 20 人；6/15 是前创始人，其中 3 人是 YC 背书公司的创始人；pod 制，lead 通常 4–15 年经验</li>
+<li>Palantir：2016 年前 FDE（Delta）比普通软件工程师还多；FDE 约 25% 时间在客户现场；Commure 估计最高到 50%</li>
+<li>薪酬三例（Levels.fyi 个别案例，未独立核验）：Scale.ai 中级 $286K 总包、Windsurf 中级 $185K 总包、Commure 入门 $160K 总包</li>
+<li>转发链传播数据（传播数据，不作交付证据）：@vikingmute 2026-11-24 13:40 转推，17.6K 浏览、280 赞、46 转发、369 收藏、9 回复；原帖 @GergelyOrosz 2026-11-23 发，称付费长文“一年多前”所写、当天改免费</li>
+<li>以下内容本篇原文没有，成卡时已剔除，不得引用：三家公司各自的立项 ROI 门槛、已签字的 POC 验收标准、eval 改进的量化结果（语音客户只讲了方向与结果，未给数字）、脏数据与合规细节、客户培训与采用率、续费与扩单收入数字；Viking 转述称文章“最早写于 25 年 11 月”有误，实为 2025 年 8 月 12 日发表</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>面试先问清对方是哪类 FDE</strong>：Palantir 式嵌传统公司、AI 厂商 Agent Engineer 式、B2B scaleup 集成式，三类考核方式完全不同。对方说“我们也在招 FDE”时，先问：写不写客户 infra 的代码、反哺不反哺平台、客户是按研究方向挑的还是按付费排的。</li>
+<li><strong>三段式可以直接当面试叙事骨架</strong>：scoping（几天 onsite、画流程、找最大价值点）→ validation（和用户一起建 eval、定验收、按 eval 爬坡、出终版报告）→ delivery（最小端到端单元、进生产且 eval 持续达标）。这比只讲“我做过 Agent”可信得多，和 FDE-002、FDE-008 的 Eval 先行形成一线三证。</li>
+<li><strong>Always Be Scoping 是最便宜的能力证明</strong>：多问两个问题省几天工程量——把这个原则讲成自己的工作习惯，再配一个真实例子，比背架构图管用。反面是 Ramp 警告的“章鱼”：为单个客户写的面条代码越多，平台死得越快。</li>
+<li><strong>2026 口径要更新</strong>：不要再拿“FDE 一定反哺核心平台”当卖点——作者 2026 年 11 月更新说多数公司已经不这样了；现在更值钱的说法是“AI-native 集成 + 帮客户团队建立 AI-native 工作流”。</li>
+<li><strong>招人信号可以反向准备</strong>：TA/社团 leader、服务导向、创始人/早期创业背景是 Ramp 认的好苗子信号；没有这些，就在简历与面试里补“帮别的团队成事”的具体事例。</li>
+<li><strong>薪酬谈判别只盯总包</strong>：三例总包 $160K–$286K 跨度大，且全是个别案例；Windsurf 那例股票只 $5K/年，说明 FDE 的股权结构各家差异极大，谈 offer 时要拆底薪/股票/签字费单看。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，海外 FDE 角色定义最全的一篇，按 A 级读，别按单一项目复盘引用。</strong> 三家具名信源、三段式交付流程、Ramp 四原则、FDE 与 SA/Agent Engineer 的边界、招人与薪酬与职业路径，全套都在一篇里，是目前库里最适合“面试前一晚通读”的卡。但要守住两条口径线：一是正文主体是 2025 年 8 月的，团队规模与招聘现状以 2026 年 11 月的 4 条更新为准；二是“需求 4 倍”是 Lenny's 的二手数据、薪酬是 Levels.fyi 个别案例，都不能当成已核验的行业数字引用。按“定义 + 三段式 + 四原则 + 边界”用，别按“FDE 需求涨了 4 倍、年包 28 万刀”引用。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（2026 年 11 月更新）</strong>：FDE 现在全是“AI-native forward deployed engineers”；多数公司的 FDE 不再反哺平台；角色越来越像“AI-pilled 解决方案架构师 + 产品工程师”的合体；这是极少数初创公司招人都招得吃力的岗位。</p>
+<p><strong>作者（原文要点）</strong>：FDE 是在客户团队与核心产品团队之间轮换的软件工程师，做软件、销售与平台工程的混合工作；Palantir 称其职责“类似创业公司的 CTO，小团队端到端负责高风险项目”。</p>
+<p><strong>作者（原文要点）</strong>：OpenAI 的客户项目分三段：早期 scoping（几天 onsite、画流程、找最大价值、用合成数据做原型）、validation（和用户一起建 eval、规模化标注、按 eval 爬坡、出终版报告）、delivery（每周几天 onsite、最小端到端单元）。语音客户的 eval 闭环让 Realtime API 得到改进，客户成为第一个部署进阶方案的生产客户。</p>
+<p><strong>作者（原文要点）</strong>：Ramp 的四条工作原则是 Always Be Scoping、Generalize（别做章鱼）、Do more、We win when our customers win；per diem 报销抽象为国防科技客户所建，后被其他客户复用；团队约 15 人、6 人是前创始人。</p>
+<p><strong>作者（原文要点）</strong>：FDE 与 SA 的区别是 SA 很少在客户基础设施上写代码、拿匿名化或离线数据做 MVP/PoC；FDE 直接在客户 infra 上写代码、用客户工具交付，交付标准是进生产且 eval 持续达标。Agent Engineer 与 AI 方向的 FDE 几乎是同一个角色。</p>
+<p><strong>作者（原文要点）</strong>：Ramp 招人看 drive 与工作 ethic、工程基本功、客户同理心与沟通；薪酬大概与软件工程师持平或略低，三例总包 $160K–$286K（Levels.fyi 个别案例）；职业路径上 Ramp 沿用软件工程师阶梯，Palantir 的 FDE 有人长成产品负责人、有人管大垂直行业、有人创业。</p>
+</blockquote>
+<p><em>摘录说明：标「原文要点」的为归纳转述；原始出处（仅核验用）：https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers（转发链：https://x.com/vikingmute/status/2125223007023169851，转 @GergelyOrosz https://x.com/GergelyOrosz/status/2124842826563461464）</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 81 · A 级，海外榜第 2）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>27/30</td>
+<td>OpenAI 与 Ramp 两位 FDE 负责人 + Palantir 7 年 FDE 具名访谈，Substack 软件工程类第一 newsletter 主笔；仅因薪酬为 Levels.fyi 个别案例、“4 倍”为二手引用、正文主体为 2025 年 8 月扣 3 分</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>20/25</td>
+<td>7 环节覆盖 5 环实 + 2 环半：选场景、摸现场、定方案、开发交付、迭代扩单均有真实过程，数据与集成、上线采用只有方向与原则；框架型上限在此，单项目纵深不如 FDE-002</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>17/20</td>
+<td>需求模糊、eval 不达标、大企业官僚、一次性定制 vs 平台泛化、会议过载，困难与解法一一对应；但无失败的量化复盘</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>8/15</td>
+<td>团队规模、驻场比例、创始人占比、薪酬三例均具体；但薪酬全为个别案例、“4 倍”为二手数据、eval 改进与采用数字缺失</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>9/10</td>
+<td>三段式、Ramp 四原则、FDE 边界三问、招人信号均可直接照做；扣 1 分因薪酬与职级均为美国口径，国内适用需换算</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ●（Always Be Scoping、知道建什么）②摸现场 ●（嵌进客户团队、工厂车间与 airgapped 现场）③定方案 ●（validation、eval 爬坡、最小端到端单元）④数据与集成 ◐（客户 infra 写代码、匿名化数据切分，只有方向）⑤开发交付 ●（eval 持续达标、Agents SDK、per diem 抽象复用）⑥上线采用 ◐（客户赢才算赢、节奏原则，采用事实未披露）⑦迭代扩单 ●（飞轮复用、利润中心、向新 segment 扩展）</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 Gergely Orosz《What are Forward Deployed Engineers, and why are they so in demand?》（2025-08-12，2026-11 改免费），引文均为短引并注明出处；原文未写的内容已逐项剔除，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>

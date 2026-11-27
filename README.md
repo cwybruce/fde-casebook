@@ -31,6 +31,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-009](cases/FDE-009-cnzhihao-funds-report.md) | 一张资金报表的流程改造：9 天把每天“打仗”的手工赶表变成自动发 | 智昊 @cnzhihao，一手从业者自述 | 制造业（资金管理） | 81 · A |
 | [FDE-011](cases/FDE-011-21jingji-manufacturing-quotation.md) | 五金制造企业报价从 2–5 天变 15 分钟：半年驻场，先问员工最烦什么 | 21世纪经济报道，驻场 FDE 本人口述 | 制造业（五金制造） | 73 · A |
 | [FDE-006](cases/FDE-006-john-deere-ai-customer-success.md) | 约翰迪尔：用 AI 客户成功模型卖精准农业 | OpenAI 官方博客（客户方高管访谈） | 农业（精准农业 / 农机） | 76 · A |
+| [FDE-013](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) | AI + 幼儿园：三方痛点拆得清，落地证据却没跟上 | 黄小木 @ai_xiaomu，一手从业者自述 | 教育（幼儿教育） | 66 · B |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
@@ -48,6 +49,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | 编号 | 标题 | 来源 | 行业 | 评分 |
 |---|---|---|---|---|
 | [FDE-005](cases/FDE-005-bylixing-agent-into-enterprise.md) | 众人拾柴火焰高：实体企业上 Agent，用一流模型，选二流方案 | 张立行 @bylixing，一手甲方自述 | 电商（跨境电商） | 86 · S |
+| [FDE-016](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) | Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人 | Gergely Orosz，The Pragmatic Engineer | 通用 | 81 · A |
 | [FDE-001](cases/FDE-001-liangzhu-fde-framework.md) | 为什么企业买了 AI 却用不起来：FDE 定义与三层漏斗 | 良竹 @liangzhu_AI，一手从业者自述 | 通用 | 68 · B |
 
 **观察型**

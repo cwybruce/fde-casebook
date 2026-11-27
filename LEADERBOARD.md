@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-10-31（新增 FDE-012 Miles 可信取数方法文，国内榜从 7 案扩到 8 案；客户名、周期、成本、准确率、上线事实均未披露，A 级给的是方法密度）
+最近更新：2026-11-25（新增 FDE-016 Pragmatic Engineer FDE 长文，81 分 · A 级，海外榜第 2；正文主体为 2025 年 8 月，以 2026 年 11 月补的 4 条更新为准，“需求 4 倍”为二手数据、薪酬为个别案例，均未独立核验）
 
 ---
 
@@ -26,7 +26,21 @@
 
 总评：目前公开材料里 FDE 项目复盘的天花板。这个库的主榜第 1 名短期内很难被超过。
 
-### 第 2 名 · [FDE-008 摩根士丹利：先建考题，再谈上线](cases/FDE-008-morgan-stanley-eval-first.md) — 77 分 · A 级
+### 第 2 名 · [FDE-016 Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) — 81 分 · A 级
+分类：框架型 ｜ 通用 ｜ 大厂 FDE 团队驻场 ｜ 强项环节 ③定方案 ⑤开发交付
+原文：https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 27/30 | OpenAI 与 Ramp 两位 FDE 负责人 + Palantir 7 年 FDE 具名访谈，Substack 软件工程类第一 newsletter 主笔；仅因薪酬为 Levels.fyi 个别案例、“4 倍”为二手引用、正文主体为 2025 年 8 月扣 3 分 |
+| 流程完整度 | 20/25 | 7 环节覆盖 5 环实 + 2 环半：选场景/摸现场/定方案/开发交付/迭代扩单均有真实过程，数据与集成、上线采用只有方向与原则；框架型上限在此，单项目纵深不如 FDE-002 |
+| 困难与解法密度 | 17/20 | 需求模糊、eval 不达标、大企业官僚、一次性定制 vs 平台泛化、会议过载，困难与解法一一对应；但无失败的量化复盘 |
+| 数字可核验性 | 8/15 | 团队规模、驻场比例、创始人占比、薪酬三例均具体；但薪酬全为个别案例、“4 倍”为二手数据、eval 改进与采用数字缺失 |
+| 可迁移性 | 9/10 | 三段式、Ramp 四原则、FDE 边界三问、招人信号均可直接照做；扣 1 分因薪酬与职级均为美国口径，国内适用需换算 |
+
+总评：海外 FDE 角色定义最全的一篇，面试前一晚通读的首选。按“定义 + 三段式 + 四原则 + 边界”用，别按“需求涨了 4 倍、年包 28 万刀”引用；正文主体是 2025 年 8 月的，以 2026 年 11 月补的 4 条更新为准。
+
+### 第 3 名 · [FDE-008 摩根士丹利：先建考题，再谈上线](cases/FDE-008-morgan-stanley-eval-first.md) — 77 分 · A 级
 分类：方法型 ｜ 银行 / 金融服务（财富管理）｜ 客户方 AI 团队 + OpenAI 联合调优 ｜ 强项环节 ⑤开发交付 ③定方案
 原文：https://openai.com/index/morgan-stanley/
 
@@ -40,7 +54,7 @@
 
 总评：本批方法论最硬的一张，和 FDE-002 的 Eval 先行形成一线一证。A 级给的是方法密度，不是完整度——原文只有约一页，筛查摘要里的每日回归拦截原文没有，已剔除。
 
-### 第 3 名 · [FDE-006 约翰迪尔：用 AI 客户成功模型卖精准农业](cases/FDE-006-john-deere-ai-customer-success.md) — 76 分 · A 级
+### 第 4 名 · [FDE-006 约翰迪尔：用 AI 客户成功模型卖精准农业](cases/FDE-006-john-deere-ai-customer-success.md) — 76 分 · A 级
 分类：项目型 ｜ 农业（精准农业 / 农机）｜ 大厂客户成功模型 ｜ 强项环节 ⑥上线采用 ⑤开发交付
 原文：https://openai.com/index/john-deere-justin-rose/
 
@@ -54,7 +68,7 @@
 
 总评：按访谈读，别按复盘读。价值在订阅定价与全旅程客户成功设计；70% 是上限口径，1000:1 是愿景，筛查摘要里的农户互动提升 6 倍原文没有，已剔除。
 
-### 第 4 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
+### 第 5 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
 分类：推广型 ｜ 银行（金融服务）｜ 厂商协助的大规模内部推广 ｜ 强项环节 ⑥上线采用 ③定方案
 原文：https://openai.com/index/bbva-collaboration-expansion/
 
@@ -170,7 +184,21 @@
 
 总评：分数不高是因为它不是项目案例；但就"框架价值"单项论，它是国内材料里最值得先读的一篇。
 
-### 第 8 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
+### 第 8 名 · [FDE-013 黄小木：AI + 幼儿园](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) — 66 分 · B 级（观察）
+分类：项目型 ｜ 教育（幼儿教育）｜ 独立交付者 / 外部 FDE ｜ 强项环节 ②摸现场 ④数据与集成
+原文：https://x.com/ai_xiaomu/status/2119982061004210635
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 21/30 | 作者一手自述，56,721 粉蓝 V、身份可查；但园所名与客户名未披露、关键数字全为自报、文末带变现引流 |
+| 流程完整度 | 17/25 | 7 环节覆盖 5 环：选场景、摸现场、数据与集成较实，开发交付有交付物但缺选型与评估，定方案只有方向、上线采用只有人工审阅、迭代扩单只有构想与建议 |
+| 困难与解法密度 | 16/20 | 素材散落、三方冲突、记录散落、多对一走不通、主动记录偏倚，困难与解法一一对应；但无调优与失败量化复盘 |
+| 数字可核验性 | 4/15 | 只有自报的追问数、花费、时长与现场描述，无准确率、节省工时、采用率、成本明细与收入数字；原帖互动数据为传播数据，不作交付证据 |
+| 可迁移性 | 8/10 | 三方拆解、最小闭环、按娃分拣、老师审阅、局域网交付均可直接照做；扣 2 分因越狱与穿戴采集两处不可迁移，且需补合规设计才能用 |
+
+总评：拆解极清的敏感行业落地骨架，但按 B 级读，别按战绩引用。引用时守住口径：投入成本与时间全为自报，第四节全天候采集为作者自承未做的构想，越狱本地模型与穿戴采集不可当成推荐做法。
+
+### 第 9 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
 分类：观察型 ｜ 汽车 ｜ 专家培训切入 ｜ 强项环节 ⑥上线采用
 原文：https://x.com/miles_mazy/status/2113624481759429118
 
@@ -195,6 +223,7 @@
 | 人物 | 身份 | 为什么值得盯 | 一手含量 | 相关案例 |
 |---|---|---|---|---|
 | Colin Jarvis | OpenAI FDE 负责人 | FDE 官方定义与旗舰项目复盘的源头，目前信息密度最高的官方声音 | S | [FDE-002](cases/FDE-002-openai-deployment-gap.md) |
+| Gergely Orosz | The Pragmatic Engineer 主笔 | FDE 角色定义最全的长文作者，信源为 OpenAI 与 Ramp 两位 FDE 负责人 + Palantir 7 年 FDE 具名访谈 | A | [FDE-016](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) |
 
 ### 国内
 
@@ -204,6 +233,7 @@
 | 良竹 [@liangzhu_AI](https://x.com/liangzhu_AI) | 一线实践者，自述 14 年软件与项目经验 | 《掌控AI·FDE实战》系列，把 FDE 讲成可执行框架的中文作者 | A | [FDE-001](cases/FDE-001-liangzhu-fde-framework.md) |
 | [@miles_mazy](https://x.com/miles_mazy) | 大厂 AI 专家裸辞，做企业培训与落地 | 高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口 | A | [FDE-003](cases/FDE-003-miles-mazy-geely-training.md)、[FDE-010](cases/FDE-010-miles-mazy-data-cleaning.md)、[FDE-012](cases/FDE-012-miles-mazy-trusted-query.md) |
 | 智昊 [@cnzhihao](https://x.com/cnzhihao) | 杭州 FDE 落地交付者，CPA 出身，做高管 FDE 训练与企业主陪跑 | 首篇实录即资金报表流程改造（81 · A），选流程筛子与三层兜底讲得极实，待后续系列验证长期一手含量 | B | [FDE-009](cases/FDE-009-cnzhihao-funds-report.md) |
+| 黄小木 [@ai_xiaomu](https://x.com/ai_xiaomu) | 自述 T11 级工程师，分享 AIGC 经验与 FDE 踩坑案例 | 首篇幼儿园 AI 落地长文三方拆解极清，但交付证据薄、越狱与穿戴采集两处需打折，待后续系列验证长期一手含量 | B | [FDE-013](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) |
 | 冯璐瑶 | 钥蚀科技创始人，FDE 创业交付团队 | 少数公开真实定价与中小客户画像的创业型 FDE（目前信源经媒体深访转述） | B | [FDE-004](cases/FDE-004-china-entrepreneur-fde-truth.md) |
 | 码良 [@cxjwin](https://x.com/cxjwin) | Agent 工程作者 | 其 multi-agent 材料被 FDE 企业培训直接引用——相邻领域，但 FDE 必学 | B | 关联 [FDE-003](cases/FDE-003-miles-mazy-geely-training.md) |
 
