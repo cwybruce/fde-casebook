@@ -32,6 +32,8 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-011](cases/FDE-011-21jingji-manufacturing-quotation.md) | 五金制造企业报价从 2–5 天变 15 分钟：半年驻场，先问员工最烦什么 | 21世纪经济报道，驻场 FDE 本人口述 | 制造业（五金制造） | 73 · A |
 | [FDE-006](cases/FDE-006-john-deere-ai-customer-success.md) | 约翰迪尔：用 AI 客户成功模型卖精准农业 | OpenAI 官方博客（客户方高管访谈） | 农业（精准农业 / 农机） | 76 · A |
 | [FDE-013](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) | AI + 幼儿园：三方痛点拆得清，落地证据却没跟上 | 黄小木 @ai_xiaomu，一手从业者自述 | 教育（幼儿教育） | 66 · B |
+| [FDE-014](cases/FDE-014-quanlei-rd-ai-transformation.md) | 从个人提效到组织能力，500 人研发团队的 AI 转型战报 | 权记，一手从业者自述 | 金融（基金投研，研发团队） | 75 · A |
+| [FDE-015](cases/FDE-015-northern-trust-microsoft-onboarding.md) | 北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天 | 微软官方新闻稿 + 特写 | 金融（资产托管 / 资产服务） | 72 · A |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-015｜北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：金融（资产托管 / 资产服务）</li><li>模式：大厂 FDE 团队驻场</li><li>强项环节：⑤开发交付 ④数据与集成</li></ul>
+    <h1>FDE-015｜北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>72</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">海外榜第 5</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：Microsoft News 官方新闻稿《Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI》，2026-11-09；微软官方特写《At Northern Trust, finance experts and Microsoft engineers partner to move faster on AI》，2026-11-09。新闻稿：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/ ；特写：https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai/</li>
+<li><strong>可信度</strong>：官方博客 / 厂商发布（微软与客户联合发布，具名客户 + 具名 FDE 负责人；数字为厂商公布口径、新闻稿以脚注标注方法，未经第三方审计；属厂商发布口径，但有生产实测方法与受控测试口径，比纯 PR 稿硬一档）</li>
+<li><strong>类型</strong>：项目型——单一客户（北方信托）机构开户智能体的生产交付实录</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：金融（资产托管 / 资产服务）｜ 模式：大厂 FDE 团队驻场 ｜ 强项环节：⑤开发交付 ④数据与集成 ｜ 榜单评分：72 · A（海外榜第 5），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>北方信托给新机构客户开户，要把客户多年、多投资、多格式的交易历史转成行内平台的标准格式，是开户链里最费人的一段。微软 Frontier Company 的 FDE 团队与行内金融专家一起做了开户智能体：共建规则库、业务词汇锚定模型、用以往真实开户的匿名数据学习、F1 首过分 hill-climb 爬到 96.5%，剩下不确定的 3.5% 转人工；数据准备从 2.5 周压到 3 天（部署后真实开户实测口径），去活前仍走常规对账流程。这是微软 Frontier Company（7 月成立）首个有名有姓、带前后对比数字的受监管金融业生产案例。短板是困难密度与过程细节仍薄（未披露规则库规模、迭代轮次、POC 边界），按 A 级下限读，别按战绩引用。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li><strong>开户是新机构客户入驻最费人的一段</strong>：把客户多年投资与交易数据、从多个来源汇总、还原业绩历史（尤其另类资产）、转成北方信托报送环境能直接用的标准格式。</li>
+<li><strong>选场景判据（来源明确讲到）</strong>：Northern Trust 调查称 57% 的资产所有者认为「从多个内外部来源整合数据」是最大挑战；COO 原话：用微软的 FDE 是为了「把一件可能被延后的事快速推向市场」（speed to market），上线后「回款速度快得多、客户更满意」。</li>
+<li><strong>ROI 口径</strong>：来源未披露成本与投入产出数字。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li><strong>困难具体</strong>：不同金融机构对同一业务用词不同，客户的电子表格格式各异（COO 原话 "Everybody's spreadsheet is different"）；数据散在多年、多投资、多格式的历史记录里。</li>
+<li><strong>组织 / 流程细节</strong>：来源未披露摸现场的调研过程与预期差。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li><strong>方向明确</strong>：做一个能把多年交易历史与现金流转成行内平台标准格式的开户智能体，目标是「快且准」，明确不要出错（"They knew what they didn't want: errors"）。</li>
+<li><strong>已签字 POC 边界与验收标准</strong>：来源未披露签字版 POC；验收口径以 F1 首过 96.5% 与生产实测时间为准（见⑤⑦）。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li><strong>解法具体</strong>：FDE 与行内金融专家共建规则库（rule library）：把业务词汇锚定进模型，用以往多次真实开户的匿名数据跑、看数据最终如何被组织，帮助模型学习；行内团队持续反馈、规则库随之扩展。</li>
+<li><strong>数据不出域</strong>：所有客户数据留在北方信托内部，不用于训练任何外部模型。</li>
+<li><strong>脏数据细节</strong>：来源未披露具体脏数据案例与接口清单。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li><strong>技术栈 Azure + Microsoft Foundry</strong>，接入分析师熟悉的 Microsoft 365 工具（Excel、SharePoint），分析师可在熟悉工具里复核、改判、处理例外。</li>
+<li><strong>evals 具体</strong>：F1 首过质量分经 hill-climb（持续改进）爬到 96.5%（精确率与召回率合成指标）；剩余 3.5%（模型不确定如何分类的部分）转人工复核；96.5% 来自 7 个代表性真实匿名历史客户交易工作簿的受控测试（新闻稿脚注口径）。</li>
+<li><strong>Azure 知识层留存已批准的开户专业知识</strong>。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li><strong>人工兜底具体</strong>：全程嵌入人工监督（human oversight），分析师复核输出、评估推理、解决例外、通过专家反馈持续改进；去活前仍走常规对账流程（核对本行账簿与前任管理人一致）；COO 明确划线：「我们不会很快让 AI 自己去做 1 亿美元的支付」。</li>
+<li><strong>推广动作</strong>：全行 2.3 万员工接受 Copilot 培训，已创建 1.5 万+ Copilot agent（从招股书等文件中挖数据点），并办了带现金奖励的最佳 agent 比赛；员工问「这对工作意味着什么」，COO 的回答是工作会变、要学新技能（以自己早年查微缩胶片债券为例）。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li><strong>已发生的续费 / 扩单</strong>：来源未披露。</li>
+<li><strong>方向性事实</strong>：双方宣布扩大合作（开户智能体是扩大合作的第一个落地成果）；银行正在看 AI agent 用于其他产品与服务。</li>
+<li><strong>扩单数字</strong>：来源未披露。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（口径已注明）</h2>
+<ul>
+<li>数据准备时间 -83%（2.5 周 → 3 天，部署后真实开户场景实测，含转换 + 分析师复核 + 异常处理 + 终验；厂商公布口径，未独立核验）</li>
+<li>F1 首过 96.5%（7 个代表性真实匿名历史工作簿受控测试，精确率与召回率合成指标；厂商公布口径，未独立核验）</li>
+<li>剩余 3.5% 转人工（厂商公布口径）</li>
+<li>57% 资产所有者称多源数据整合是最大挑战（Northern Trust 调查口径，未独立核验）</li>
+<li>截至 2026-09-30 北方信托托管 / 管理资产 19.9 万亿美元、管理资产 2.0 万亿美元（厂商公布口径）</li>
+<li>2.3 万员工 Copilot 培训、1.5 万+ Copilot agent（厂商公布口径）</li>
+<li>以下内容本篇原文没有，成卡时已剔除，不得引用：规则库规模、迭代轮次、POC 边界与验收标准（签字版）、项目成本与投入产出数字、采用率、已发生的续费与扩单数字、具体脏数据案例与接口清单</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>面试回答「数据类交付验收标准怎么定」</strong>：用「F1 首过分 + 不确定部分转人工 + 去活前仍走常规对账」三层讲法，比只报一个准确率可信得多。</li>
+<li><strong>回答「脏数据 / 多格式来源怎么处理」</strong>：用「规则库共建 + 业务词汇锚定 + 以往真实匿名数据学习」的链条，重点是 FDE 与行内专家一起建规则库，而不是模型自己猜。</li>
+<li><strong>回答「受监管行业怎么上 AI」</strong>：用 COO 的划线句「不会让 AI 自己去做 1 亿美元的支付」+「数据不出域、不训外部模型」，再加去活前常规对账兜底。</li>
+<li><strong>回答「FDE 对客户的价值首先是什么」</strong>：用「把一件可能被延后的事快速推向市场」——先讲速度，再讲数字。</li>
+<li><strong>与 FDE-012 对照读</strong>：同是「取数 / 查数」交付，这篇胜在讲清了生产实测与 eval 爬坡，012 胜在讲清了四次踩坑的失败史。讲验收讲这篇，讲踩坑讲 012。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，下限档，微软 Frontier Company 首个有名有姓的受监管金融业生产案例。</strong> 困难点具体——各家金融机构对同一业务用词不同、多年多格式交易历史要转标准格式、受监管行业容错极低；解法也具体——FDE 与行内金融专家共建规则库、业务词汇锚定模型、用以往真实开户匿名数据做学习、hill-climb 式 F1 爬坡、不确定的 3.5% 转人工、分析师在熟悉的 Excel/SharePoint 里复核、去活前仍走常规对账流程。短板是困难密度与过程细节仍薄（未披露规则库规模、迭代轮次、POC 边界），按 A 级下限读、别按战绩引用。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>COO Pete Cherecwich（原文原句）</strong>："Everybody's spreadsheet is different."</p>
+<p><strong>COO Pete Cherecwich（原文原句）</strong>："By using Microsoft's FDEs, I got speed to market for something that might have otherwise been deprioritized."</p>
+<p><strong>COO Pete Cherecwich（原文原句）</strong>："We are not going to have AI do $100-million payments on its own anytime soon."</p>
+<p><strong>特写（原文要点）</strong>：他们要的很清楚：一个能把多年交易历史与现金流转成行内平台标准格式的开户智能体，要快且准；不要出错。FDE 与行内金融专家共建规则库，把业务词汇锚定进模型，用以往多次真实开户的匿名数据学习，行内团队持续反馈、规则库随之扩展；F1 首过分 hill-climb 爬到 96.5%，剩下不确定的 3.5% 转人工；去活前仍走常规对账流程，核对本行账簿与前任管理人一致。</p>
+<p><strong>特写（原文要点）</strong>：所有客户数据留在北方信托内部，不用于训练任何外部模型；分析师在熟悉的 Excel 与 SharePoint 里复核、改判、处理例外；全行 2.3 万员工接受 Copilot 培训，已创建 1.5 万+ Copilot agent。</p>
+</blockquote>
+<p><em>摘录说明：标「原文原句」的为逐字引用，标「原文要点」的为归纳转述；原始出处（仅核验用）：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/ 、https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai/</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 72 · A 级，海外榜第 5）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>24/30</td>
+<td>微软与客户联合发布，具名客户 + 具名 FDE 负责人（Vik Singh）；但数字为厂商公布口径、未经第三方审计，扣 6 分</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>16/25</td>
+<td>7 环节覆盖 4 环实 + 2 环半：选场景、数据与集成、开发交付、上线采用较实，摸现场与定方案只有方向、迭代扩单只有扩大合作的方向</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>14/20</td>
+<td>术语不一、多格式历史、容错极低，困难与解法一一对应；但未披露规则库规模、迭代轮次、POC 边界，密度仍薄</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>10/15</td>
+<td>2.5 周 → 3 天为部署后生产实测、F1 96.5% 为受控测试口径，均具体且有方法脚注；但成本、采用率、扩单数字缺失</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>8/10</td>
+<td>三层验收、规则库共建、数据不出域均可直接照做；扣 2 分因受监管金融场景专用性</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ●（57% 调查、speed to market）②摸现场 ◐（术语不一、格式各异，调研过程未披露）③定方案 ◐（快且准、不要出错，签字版 POC 未披露）④数据与集成 ●（规则库共建、业务词汇锚定、数据不出域）⑤开发交付 ●（Azure + Foundry、F1 爬坡、Excel/SharePoint 复核）⑥上线采用 ●（人工兜底、常规对账、COO 划线、Copilot 推广）⑦迭代扩单 ○（扩大合作方向，续费与扩单数字未披露）</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 Microsoft News《Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI》与微软官方特写《At Northern Trust, finance experts and Microsoft engineers partner to move faster on AI》（2026-11-09），引文均为短引并注明出处；原文未写的内容已逐项剔除，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>

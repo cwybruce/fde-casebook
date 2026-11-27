@@ -32,6 +32,8 @@ CASE_STEMS = [
     "FDE-011-21jingji-manufacturing-quotation",
     "FDE-012-miles-mazy-trusted-query",
     "FDE-013-ai-xiaomu-kindergarten-ai",
+    "FDE-014-quanlei-rd-ai-transformation",
+    "FDE-015-northern-trust-microsoft-onboarding",
     "FDE-016-pragmatic-engineer-fde-deepdive",
 ]
 

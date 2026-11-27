@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-014｜权记：从个人提效到组织能力，500 人研发团队的 AI 转型战报 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：金融（基金投研，研发团队）</li><li>模式：外部 FDE 驻场 + 培训形态交付</li><li>强项环节：⑥上线采用 ③定方案</li></ul>
+    <h1>FDE-014｜权记：从个人提效到组织能力，500 人研发团队的 AI 转型战报</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>75</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">国内榜第 4</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：权记（quanlei.com 作者，一手从业者自述；作者未明示身份与单位，文中提及可获得阿里内部信息、客户曾误以为 Spec 文档是阿里内部提炼成果，疑为阿里相关 FDE/咨询人员，未明示故不坐实）《从个人提效到组织能力：软件研发团队代码全生命周期智能转型实践 · FDE 战报复盘》，2026-11-12 发布（注：该站页面头部显示的发布日期随站点更新逐日变动，2026-11-27 复核时显示为 2026-11-27；本文按 2026-11-12 发现时的搜索元数据计）。原文：https://www.quanlei.com/fde/enterprise-rd-ai-transformation</li>
+<li><strong>可信度</strong>：一手从业者自述（客户为匿名基金公司；作者身份未明示；数字全部为作者自报，未独立核验；完整 ROI 数据作者自承客户未开放披露）</li>
+<li><strong>类型</strong>：项目型——单一客户（匿名基金公司）研发组织级 AI 转型的四个月战报复盘</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：金融（基金投研，研发团队）｜ 模式：外部 FDE 驻场 + 培训形态交付 ｜ 强项环节：⑥上线采用 ③定方案 ｜ 榜单评分：75 · A（国内榜第 4），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>一家基金公司的 500 多人研发团队，人人都在用 AI Coding，但各用各的工具、各有各的习惯，组织层面形不成能力。作者进场后做的不是教工具，而是把个人提效做成组织能力：先摸清三层问题（认知不统一、工具和方法不统一、组织方式要变），再用三期、每期五天半线下把培训做成一条完整业务故事线，沉淀物是 Spec 文档体系、CI/CD 智能评审守卫与代码隐私审计网关。这篇最硬的是上线采用一环：确立「不把代码采纳率作为 KPI」的底线红线，摸清出料人、说判断人、签字人三位置，先攻最苦最累的脏活（遗留代码补单测、无文档接口治理）。短板也很明确：客户与作者身份均未明示，完整 ROI 数据客户未开放，制造业客户的节省数字只是短期几天内的内部统计。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li><strong>客户与团队</strong>：一家基金公司，偏基金投研，围绕股票、汽车等领域做基金管理；内部研发团队 500+ 工程师，需求零散且变化快，产品经理或业务部门一天可能提出好几个需求。</li>
+<li><strong>作者判断的核心问题不是「怎么教大家用 AI Coding」，而是三层</strong>：认知不统一（各人对 AI Coding 能力水平无统一标准）、工具和方法不统一（各人工具与习惯不同、协作方式未随 AI 变化）、组织方式要变（管理层想调角色与流程、但无现成答案）。</li>
+<li><strong>ROI 口径</strong>：来源未披露成本与投入产出数字，作者明确称完整 ROI 数据客户未开放。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li><strong>困难一——前期调研经常失真</strong>：提前了解到客户团队用 AI Coding 能力比较深、准备了很多高阶内容，结果到现场发现大家连基础问题都没解决，只能现场降级、从基础开始；反过来也一样（预判一般、现场已很熟练时把「压箱底」内容拿出来）。</li>
+<li><strong>解法</strong>：不要完全相信前期调研，通过真实操作、快速原型和现场交流验证；先做一部分、再和客户确认，发现不对就改。</li>
+<li><strong>角色需求拆分</strong>：老板关心整体转型能否发生、研发关心工具能否真提效、产品经理关心流程怎么变、HR 关心培训每天能获得什么。</li>
+<li><strong>摸现场未披露</strong>：客户现有系统、代码库规模、工具使用分布等细节，来源未披露。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li><strong>客户已确定采用阿里的相关能力，但「买了之后具体怎么做」无清晰答案</strong>。作者第一步先重新摸需求再准备课程；把培训设计成一条完整业务故事线（为什么转型、为什么要用、工具怎么进原有流程、角色怎么变、最终沉淀成企业自己的方法），五天半里边讲边观察、边培训边咨询，现场发现的问题往后调整。</li>
+<li><strong>Spec 文档从 0 到 1</strong>：行业无成熟统一标准可照搬，作者不断拆解、逐步抛出、跟客户确认、再根据反馈调整，最终搭出一套 Spec 文档（客户一度以为是阿里内部已提炼好的文档）。</li>
+<li><strong>节奏</strong>：共做三期，第一期先看清现场、第二期按第一期经验调整、后续业务人员与产品经理进入、从研发培训变成更完整的组织转型。</li>
+<li><strong>已签字 POC 边界与验收标准</strong>：来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li><strong>架构三层（来源原文图示）</strong>：企业级代码上下文增强中枢（组织私有架构脚手架与通用设计模式注入、核心微服务接口契约与数据模型语义索引）→ 智能编码助手与自动化用例生成（对齐企业编码规范自动补全函数体、边界异常条件驱动生成单元测试用例）→ CI/CD 智能评审与架构守卫门禁（静态 AST 检查防反模式与高危依赖、差异变更语义审查与变更影响范围预警）。</li>
+<li><strong>脏数据 / 老系统 / 权限合规细节</strong>：来源未披露具体脏数据案例；合规侧只讲到内网搭建代码隐私审计网关、消除敏感代码出域外泄疑虑。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li><strong>选型为阿里相关能力（客户已定）+ Codex/Claude Code 等 AI Coding 工具</strong>（团队成员此前各自在用）。</li>
+<li><strong>evals / 调优细节</strong>：来源未披露模型评估方法。</li>
+<li><strong>交付物</strong>：Spec 文档体系、CI/CD 智能评审与架构守卫门禁、代码隐私审计网关，均已沉淀为企业内部可复用方法，不再依赖某一个人现场演示。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li><strong>关键阻力</strong>：推行研发 AI 辅助最忌管理层一厢情愿强制考核代码采纳率，极易引发资深工程师对代码质量与身位威胁的无声抵制。</li>
+<li><strong>解法三件套</strong>：①确立「不把代码采纳率作为 KPI」的底线红线，摸清三位置（出料人 = 每天提 PR 的一线开发、说判断人 = 各业务线负责 Code Review 的资深专家、签字人 = 研发副总裁与 CTO）；②抓最苦最累的脏活切入：不强推业务核心逻辑生成，先攻「老旧遗留代码缺失单元测试」与「微服务无文档接口治理」，用 AI 一键生成符合 Mock 规范的高覆盖率用例；③联合技术委员会建「AI 辅助优秀重构案例周榜」，实名奖励消除架构坏味道的工程师。</li>
+<li><strong>培训、教会细节</strong>：来源未披露逐日安排，只讲到五天半线下、三期迭代。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li><strong>已发生的续费 / 扩单</strong>：来源未披露。</li>
+<li><strong>沉淀与复制事实</strong>：Spec 文档与方法已在企业内部继续复用；同一套 Spec Coding 方法与模板在另一家制造业客户实践，三个小组短期数据显示写代码时间节省约 1/3、写文档时间节省一半多、测试时间基本持平——作者自承这是客户短期几天内的内部统计，可作真实反馈、不应理解为长期完整 ROI 结论，真正有价值的评估须持续两周、一个月甚至更长时间。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（口径已注明）</h2>
+<ul>
+<li>研发团队 500+ 工程师（作者自报，未独立核验）</li>
+<li>周期 4 个月；共三期、每期五天半线下（作者自报，未独立核验）</li>
+<li>另一家制造业客户三个小组短期统计：写代码省约 1/3、写文档省一半多、测试基本持平（作者自承为短期内部统计、非长期 ROI 结论，未独立核验）</li>
+<li>完整 ROI 数据客户未开放披露（作者自承）</li>
+<li>以下内容本篇原文没有，成卡时已剔除，不得引用：客户公司名、作者身份与单位、项目成本与投入产出数字、代码采纳率、模型评估方法、逐日培训安排、已签字的 POC 边界与验收标准、已发生的续费与扩单事实、长期 ROI 结论</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>面试回答「进场先干什么」可以直接抄</strong>：「不要完全相信前期调研，快速做原型、跑真实流程，哪怕第一次只有七八十分」。这是摸现场环节最硬的讲法，比「先调研再出方案」可信得多。</li>
+<li><strong>回答「客户想一上来大投入怎么办」</strong>：「投入由轻到重，先用 API/SaaS/Agent 验证业务价值，除非有明确合规安全要求」。一上来买一体机、做微调、推翻全部工作流，是作者点名的危险做法。</li>
+<li><strong>回答「怎么推采用、工程师抵制怎么办」</strong>：「不把代码采纳率作为 KPI」+ 三位置破局（出料人/说判断人/签字人）+ 先攻最苦最累脏活，是一条完整链条，不要只讲其中一句。</li>
+<li><strong>回答「FDE 和培训/技术支持的区别」</strong>：FDE 更像翻译官——把标准化的 AI 能力翻译成具体企业能用、能跑、能沉淀的工作方式。培训是交付形式，沉淀物（Spec 文档体系 + CI/CD 守卫）才是 FDE 的分界线。</li>
+<li><strong>与 FDE-003 对照读</strong>：同是培训形态交付，这篇胜在讲清了培训之外的沉淀物（Spec 文档体系 + CI/CD 智能评审守卫），可作「培训型交付怎么不沦为 FDE-004 所说的泡沫」的正面例子。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，中文语境里罕见的「研发组织级 AI 转型」一手战报。</strong> 困难点非常具体——前期调研失真、客户一上来想重投入、行业无成熟 Spec 标准、资深工程师对采纳率 KPI 的无声抵制；解法也具体——「不把代码采纳率作为 KPI」的底线红线、三位置破局、先攻最苦最累的脏活、周榜实名奖励 + 代码隐私审计网关消合规疑虑。短板是客户与作者身份均未明示、完整 ROI 未开放、制造业客户的节省数字只是短期统计，A 级给的是困难密度与可迁移性，不是数字硬度。引用时守住口径：数字全是作者自报，「写代码省 1/3」是另一家客户的短期统计，不是本项目的长期 ROI。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（原文原句）</strong>：“不要完全相信前期调研，一定要尽可能通过真实操作、快速原型和现场交流去验证。”</p>
+<p><strong>作者（原文原句）</strong>：“投入应该由轻到重，先把业务价值验证出来，再逐步加深。”</p>
+<p><strong>作者（原文原句）</strong>：“FDE 坚定确立‘不把代码采纳率作为 KPI’的底线红线。”</p>
+<p><strong>作者（原文原句）</strong>：“FDE更像一个‘翻译官’：把标准化的AI能力，转化成具体企业、具体团队能够真正使用的东西。”</p>
+<p><strong>作者（原文要点）</strong>：Spec 文档从 0 到 1 全靠现场搭——行业无成熟标准可照搬，不断拆解、逐步抛出、跟客户确认、再根据反馈调整；客户一度以为这是阿里内部已提炼好的文档。三期迭代，第一期先看清现场，后续业务人员与产品经理进入，从研发培训变成更完整的组织转型；制造业客户三个小组的短期数据显示写代码省约 1/3、写文档省一半多，作者自承这是短期几天内的内部统计，不应理解为长期完整 ROI 结论。</p>
+</blockquote>
+<p><em>摘录说明：标「原文原句」的为逐字引用，标「原文要点」的为归纳转述；原始出处（仅核验用）：https://www.quanlei.com/fde/enterprise-rd-ai-transformation</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 75 · A 级，国内榜第 4）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>22/30</td>
+<td>一手从业者自述，现场细节与对话均亲历口径；但作者身份与单位未明示、客户为匿名基金公司、数字全为自报、完整 ROI 数据客户未开放，扣 8 分</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>19/25</td>
+<td>7 环节覆盖 5 环实 + 2 环半：选场景、摸现场、定方案、上线采用均有真实过程，开发交付有交付物但缺 evals，数据与集成只有架构图与合规一句、迭代扩单只有另一客户的短期数据</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>18/20</td>
+<td>调研失真、大投入冲动、无 Spec 标准、采纳率 KPI 抵制，困难与解法一一对应且都落到具体动作；但无失败的量化复盘</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>6/15</td>
+<td>500+ 人、4 个月、三期五天半、1/3 与一半多均具体；但全为作者自报、制造业客户数字只是短期统计、完整 ROI 未开放</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>10/10</td>
+<td>满分。三位置破局、不把采纳率作 KPI、由轻到重、先攻脏活、翻译官定位，任何行业的组织级 AI 转型都能直接照做</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ●（三层问题、500+ 人团队）②摸现场 ●（调研失真、角色需求拆分）③定方案 ●（业务故事线、Spec 从 0 到 1、三期节奏）④数据与集成 ◐（架构三层图示、审计网关，脏数据细节未披露）⑤开发交付 ◐（选型与三件交付物实，evals 未披露）⑥上线采用 ●（KPI 红线、三位置、脏活切入、周榜奖励）⑦迭代扩单 ◐（内部复用与另一客户短期数据，续费事实未披露）</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自权记《从个人提效到组织能力：软件研发团队代码全生命周期智能转型实践 · FDE 战报复盘》（2026-11-12），引文均为短引并注明出处；原文未写的内容已逐项剔除，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
