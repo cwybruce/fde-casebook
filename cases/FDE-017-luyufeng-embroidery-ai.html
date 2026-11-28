@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-017｜芦宇峰：诸暨刺绣厂，Computer Use 走不通，改标注 + 后训练 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：传统制造（刺绣）</li><li>模式：外部 FDE 团队驻场交付</li><li>强项环节：②摸现场 ⑤开发交付</li></ul>
+    <h1>FDE-017｜芦宇峰：诸暨刺绣厂，Computer Use 走不通，改标注 + 后训练</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>72</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">国内榜第 7</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：芦宇峰（深空之序联合创始人兼 COO）《FDE：AI 落地的核心竞争力》，1024 模力工场·AI 社区日分享，InfoQ 2026-11-02 刊发。原文：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa</li>
+<li><strong>可信度</strong>：具名一手从业者自述，项目有具体交付过程与前后对比数字；但数字全部为演讲者自报、未独立核验；文末带公司业务与合作招募尾巴，核心交付过程仍具体可核。本卡只拆同一演讲中的诸暨刺绣厂一案，义乌 1039 报关案另见 <a href="FDE-018-luyufeng-customs-1039.html">FDE-018</a></li>
+<li><strong>类型</strong>：项目型——单一客户（诸暨刺绣厂）AI 打版落地</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：传统制造（刺绣）｜ 模式：外部 FDE 团队驻场交付 ｜ 强项环节：②摸现场 ⑤开发交付 ｜ 榜单评分：72 · A（国内榜第 7，草稿评分），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>诸暨刺绣厂想用 Computer Use 模仿老师傅操作 Wilcom 打版软件，复杂工艺判断复制不了，改走标注数据 + 后训练、原图直出针迹文件；2 万多套数据人工标注，难度 1–5 级图案分钟级出图；老师傅一看生成图，发现要剪线打结 700 多次，FDE 驻厂陪老师傅亲手打版、反复验证才把坑填平；老师傅抵触被“蒸馏”，解法是一句话：“不是取代你，是让你提前下班。”这是国内榜少见的“非互联网、非金融”甲方现场卡。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li><strong>打版是刺绣生产的核心环节</strong>：老师傅用 Wilcom 软件操作，工艺判断高度依赖经验。选它不是因为“能演示 AI”，而是因为打版慢、依赖人，是真瓶颈。</li>
+<li><strong>选场景未披露</strong>：客户是怎么谈下来的、报价与合作模式、为什么先接这一单，来源未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li><strong>第一条路走不通是在现场发现的</strong>：最初想用 Computer Use 模仿老师傅操作 Wilcom 软件打版，进场后才发现复杂工艺判断复制不了——看屏操作学不会老师傅脑子里的判断。这不是在办公室能想明白的，是驻厂后才确认的死路。</li>
+<li><strong>方法论原文</strong>：进场先收集资料——很多资料在微信和员工电脑里，不在任何系统里。</li>
+<li><strong>摸现场未披露</strong>：现场待了多久、跟谁对接、调研提纲，来源未披露。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li><strong>改道</strong>：Computer Use 路线放弃后，改走标注数据 + 后训练、原图直出针迹文件。方案不是“换个模型”，是换了整条技术路线：从“模仿人的操作”改成“学会人的判断再直接出结果”。</li>
+<li><strong>定方案未披露</strong>：已签字的 POC 边界与验收标准、后训练的模型选型，来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li><strong>数据是人标出来的</strong>：2 万多套数据人工标注，难度 1–5 级图案分钟级出图。标注本身就是交付的一部分，不是准备工作。</li>
+<li><strong>数据与集成未披露</strong>：标注团队规模与成本、后训练的数据配比与轮次、数据合规与权限处理，来源未披露。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li><strong>最硬的一幕</strong>：老师傅一看生成图，发现要剪线打结 700 多次——模型出的图在工艺上是错的。解法不是调参数，是 FDE 驻厂陪老师傅亲手打版、反复验证才解决。交付标准不在屏幕上，在老师傅手里。</li>
+<li><strong>开发交付未披露</strong>：后训练的模型与参数、每次迭代的评估方法，来源未披露。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li><strong>采用阻力是人的抵触</strong>：老师傅不愿被“蒸馏”——怕自己的手艺被 AI 学走、自己被取代。解法不是技术，是讲清一句话：“不是取代你，是让你提前下班。”把“被替代”翻成“被减负”，人才肯配合。</li>
+<li><strong>方法论原文</strong>：亲手把业务做一遍——FDE 自己先成为半个业务员，再谈系统怎么做。</li>
+<li><strong>上线采用未披露</strong>：客户内部的培训、推广、采用率、老师傅们最终的实际使用情况，来源未披露。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li><strong>方法论的收口是算账</strong>：沉淀 Skill 仓库 + 真实场景测试用例 Harness，最后测算业务结果——省多少时间、降多少成本。Skill 仓库与 Harness 是留给下一个客户的复用资产，不是只服务这一单。</li>
+<li><strong>迭代扩单未披露</strong>：续费、扩到其他工厂的复制路径、Skill 仓库的规模，来源未披露。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部演讲者自报，未独立核验）</h2>
+<ul>
+<li>2 万多套数据人工标注（演讲者自报，未独立核验）</li>
+<li>难度 1–5 级图案分钟级出图（演讲者自报，未独立核验）</li>
+<li>生成图曾出现剪线打结 700 多次（演讲者自报，未独立核验）</li>
+<li>以下内容本篇原文没有，成卡时已剔除，不得引用：标注团队规模与成本、后训练模型与参数、客户全名与合作金额、续费与扩单数字</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>“模仿人的操作”与“学会人的判断”是两条路线</strong>：Computer Use 看屏操作学不会复杂工艺判断时，改走标注 + 后训练、原图直出结果。面试里被问“为什么不用 Computer Use”时，这就是现成的回答：操作能模仿，判断模仿不了。</li>
+<li><strong>交付标准在老师傅手里，不在屏幕上</strong>：生成图要剪线打结 700 多次，就是模型错了。FDE 的活是驻厂陪着亲手打版、反复验证，不是调完参数交差。</li>
+<li><strong>“不是取代你，是让你提前下班”</strong>：老师傅抵触被“蒸馏”时，解法是一句话翻转——把替代叙事翻成减负叙事。与 FDE-011“先问最烦什么换信任”、FDE-014“不把代码采纳率作为 KPI”同属采用环节的三张牌。</li>
+<li><strong>资料在微信和员工电脑里</strong>：进场先收集资料、亲手把业务做一遍，再谈系统。</li>
+<li><strong>收口要算账</strong>：Skill 仓库 + 真实场景 Harness + 业务结果测算，是这篇区别于纯方法论帖子的地方，也是面试里讲“我怎么证明交付有效”的现成框架。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，国内榜少见的非互联网、非金融甲方现场卡，按 A 级下限读。</strong> 改道原因、700 多次剪线打结、“让你提前下班”的采用话术、四步方法论（收集资料 / 亲手做一遍 / Skill 仓库 + Harness / 测算业务结果）可以直接照做。短板也明确：数字全是演讲者自报、文末带招募尾巴、后训练技术细节未披露、续费扩单未知。按“现场 + 改道 + 采用话术 + 算账收口”用，别按换算数字引用。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（方法论）</strong>：进场先收集资料（很多在微信和员工电脑里）、亲手把业务做一遍、沉淀 Skill 仓库 + 真实场景测试用例 Harness、最后测算业务结果（省多少时间、降多少成本）。</p>
+<p><strong>作者（刺绣厂）</strong>：最初想用 Computer Use 模仿老师傅操作 Wilcom 软件打版，发现复杂工艺判断复制不了，改走标注数据 + 后训练、原图直出针迹文件；2 万多套数据人工标注，难度 1–5 级图案分钟级出图；老师傅一看生成图，发现要剪线打结 700 多次，FDE 驻厂陪老师傅亲手打版、反复验证才解决。</p>
+<p><strong>作者（刺绣厂·采用）</strong>：老师傅不愿被“蒸馏”的抵触，解法是讲清“不是取代你，是让你提前下班”。</p>
+</blockquote>
+<p><em>摘录说明：标「作者」的为归纳转述；原始出处（仅核验用）：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa（芦宇峰《FDE：AI 落地的核心竞争力》，InfoQ 2026-11-02，1024 模力工场·AI 社区日分享；数字全部为演讲者自报，未独立核验；文末带公司业务与合作招募尾巴）</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 72 · A 级，国内榜第 7——草稿评分）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>23/30</td>
+<td>具名一手从业者自述（深空之序联合创始人兼 COO），InfoQ 刊发、1024 分享实录；仅因数字全为自报、文末带公司业务与合作招募尾巴扣 7 分</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>17/25</td>
+<td>7 环节覆盖 5 环实 + 2 环半：选场景、摸现场、改道定方案、开发交付、上线采用均有真实过程，数据与集成只有标注一句、迭代扩单只有方法论方向</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>17/20</td>
+<td>Computer Use 复制不了工艺判断、700 多次剪线打结、老师傅抵触被“蒸馏”，困难与解法一一对应；但无失败的量化复盘</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>7/15</td>
+<td>2 万多套标注、分钟级出图、700 多次均具体；但全为演讲者自报，无第三方核验、无准确率，数字比合卡版少一组</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>8/10</td>
+<td>四步方法论、Skill 仓库 + Harness、算账收口、“让你提前下班”的采用话术均可直接照做；扣 2 分因刺绣工艺场景专用性，且拆卡后少了报关一案的跨行业佐证</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ●（打版瓶颈）②摸现场 ●（Computer Use 死路现场确认、资料在微信与员工电脑里）③定方案 ●（改走标注 + 后训练）④数据与集成 ◐（人工标注，只有方向）⑤开发交付 ●（驻厂陪打版反复验证）⑥上线采用 ●（“让你提前下班”、亲手把业务做一遍）⑦迭代扩单 ◐（Skill 仓库 + Harness + 算账，只有方向）</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自芦宇峰《FDE：AI 落地的核心竞争力》（InfoQ 2026-11-02），引文均为短引并注明出处；原文未写的内容已逐项剔除，请以原文为准。同一演讲的义乌 1039 报关案另见 FDE-018。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
