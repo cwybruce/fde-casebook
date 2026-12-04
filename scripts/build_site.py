@@ -37,6 +37,7 @@ CASE_STEMS = [
     "FDE-016-pragmatic-engineer-fde-deepdive",
     "FDE-017-luyufeng-embroidery-ai",
     "FDE-018-luyufeng-customs-1039",
+    "FDE-019-jiemian-fde-in-china",
 ]
 
 CSS = """

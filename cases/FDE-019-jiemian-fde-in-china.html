@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-019｜界面新闻《FDE在中国：很热、很早、很乱》 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>拼图型</li><li>行业：跨行业（制造 / 物流 / 服务）</li><li>模式：独立 FDE / 小型 FDE 团队驻场</li><li>强项环节：②摸现场 ⑥上线采用</li></ul>
+    <h1>FDE-019｜界面新闻《FDE在中国：很热、很早、很乱》</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>74</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">国内榜第 6</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：界面新闻·镜相工作室，记者李丹、编辑胡苗；媒体深度报道（5 位受访者一手口述拼图，与 FDE-004 同形）；36kr 首发约 2026-12-01（未能独立核实）、界面转载约 2026-12-03（界面页注明「本文为转载内容」，站内图片日期为 2026-12-03）。原文：https://www.jiemian.com/article/15406072.html</li>
+<li><strong>可信度</strong>：媒体深度报道，5 位具名受访者一手口述，困难点具体、有失败实录；但客户公司名均未披露，薪酬与报价数字为受访者自报、未独立核验；界面为转载，首发日期未能独立核实</li>
+<li><strong>类型</strong>：拼图型——5 位一线 FDE 的口述拼图，非单一项目复盘</li>
+<li><strong>分类</strong>：拼图型 ｜ 行业：跨行业（制造 / 物流 / 服务）｜ 模式：独立 FDE / 小型 FDE 团队驻场 ｜ 强项环节：②摸现场 ⑥上线采用 ｜ 榜单评分：74 · A（国内榜第 6），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>5 位一线 FDE 的口述拼图——老板连豆包都没用过、管理端还停在 Excel 与微信、AI 读不了 3D 模型、Vibe Coding 的系统“宕机 5 分钟公司就垮”、企二代推不动，结论是 FDE 首先是“驻场许愿机、老板话疗师”，先管预期再谈交付。中文语境里继 FDE-004 之后第二篇成色够硬的 FDE 现场口述合集。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li><strong>需求常不是从业务出发，而是从股价与短视频里“听说”AI</strong>：Lawted 2026 年 3 月在深圳见物流老板，老板因英伟达股价暴涨想“装龙虾”（OpenClaw），却连豆包都没用过；娜娜 5 月进朋友家机械制造企业“装飞书”，起因只是老板听说飞书好用、员工不会下载。</li>
+<li><strong>判据</strong>：先分清需求是真实业务痛点还是外部信息刺激。老板们的需求有时确实抓住经营痛点（如报价太慢、电话销售转化），只是对 AI 能力有过于美好的预期——在 FDE 看来就像“许愿”。</li>
+<li><strong>选场景未披露</strong>：单一项目的立项决策过程、报价与合作模式，来源未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li><strong>生产端与管理端是两个世界</strong>：Lawted 走进制造业工厂，生产端已现代化，管理端回到原始状态——每天 34 个班组把数据填进 Excel 发到微信，再由几名员工专门下载汇总。娜娜的客户百人规模、营收过亿，但每个零部件的工时、成本至今没有明确测算，“物料清单也不清楚，施工工序也不清楚”，全靠车间主任主观经验。</li>
+<li><strong>老板侧</strong>：普遍没有订阅付费软件的习惯，“10 万元一次性买断，你直接告诉我能有什么效果”。过去想数字化只有两条路——自建 IT 团队（中小企业负担不起）、买通用企业级软件（不贴合业务，员工用着用着又回到 Excel）。</li>
+<li><strong>干中学是共识</strong>：娜娜连 AutoCAD 是什么都不知道，靠把会议对话发给 AI 分析、“差不多看个框架，行，下午聊去了”；魏去云第一次和部门开会听不懂名词，先不说话、录下来回去问 AI。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li><strong>方向在 GT 赛车队项目里</strong>：做一个 agent，所有人和 agent 交互，围绕 agent 工作，“而不是做一个系统。这样维护起来会轻很多。”Lawted 认为这是 AI native 组织的本质。</li>
+<li><strong>定方案未披露</strong>：单一项目的 POC 边界与验收标准，来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li><strong>数据断层即核心困难</strong>：管理端数据散在 Excel 与微信里，无数字化文档化基础；清洗、接口、权限合规的具体做法，来源未披露。</li>
+<li><strong>能力边界先算清</strong>：制造业工厂报价太慢（核算成本 2–3 天、订单流失），Lawted 实际尝试后发现“AI 的能力还不足以支撑这种复杂的工业场景，读不了工厂的 3D 模型，理解不了空气动力学、热力学传导这些东西”；西门子仿真测算软件一年服务费几千万，“想用 AI 加我们几个人，就把西门子干掉，没那么简单。”</li>
+<li><strong>数据与集成未披露</strong>：脏数据的清洗方法、系统接口清单、权限合规处理，来源未披露。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li><strong>Lawted 第一个项目失败实录</strong>：他“手搓”了一个系统，所有流程、环节、数据都能跑，内部试用反馈不错；交付时老板问“这个东西会不会坏？”，他答“肯定会坏，因为程序是 AI 写出来的”；老板说“如果这个系统哪怕宕机 5 分钟、10 分钟，我整个公司就垮掉”；Lawted 把定金退还给老板。复盘：“只做系统，就会陷入无尽的维护，本质上还是软件外包”，“现在很多 FDE 不是 FDE，只是会 Codex 的外包”。</li>
+<li><strong>成功对照</strong>：2026 年 6 月新加坡 GT 赛车队，十多人分布在不同国家、跨时区协同困难；老板要一个 agent“相当于老板的分身”，大家把信息发给 agent、agent 在对应时区通知不同的人，交付后团队都觉得效果很好。</li>
+<li><strong>agent 为中心的复用逻辑</strong>：摄影师修图的例子——Vibe Coding 的系统里 FDE 得问清每个需求再一个个写功能；agent 为中心时，摄影师自己和 agent 说，agent 再梳理成 skill，“其实我到最后也不知道摄影师怎么做图，但 agent 知道就够了。”</li>
+<li><strong>开发交付未披露</strong>：选型、evals、调优细节，来源未披露。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li><strong>员工接触 AI 意愿低</strong>：魏去云总结 FDE 的功能是“驻场许愿机、老板话疗师”——“员工接触 AI 的意愿比较低，但老板是真焦虑，业绩上不来，又觉得没跟上时代，所以就想无论如何先拥抱 AI 再说。”</li>
+<li><strong>企二代“推不动”</strong>：Lawted 和一家汽车制造业的企二代谈过合作，二代很赞同他的理念，“但推不动。”小北接触的企二代转型意愿强、对技术理解更深，但公司内部其他人未必愿意：“你天天在那深挖人家的需求，他们会觉得好像要把他们取代了……要真全面转型，那本质就是利益的重组了，会更复杂。”</li>
+<li><strong>预期管理是 FDE 的职能</strong>：魏去云认为，“FDE 还有一个职能，就是知道 AI 的能力边界在哪。对于不懂 AI 的人，他可能觉得 AI 现在啥都能干。FDE 就是一个很好的管理他们预期的角色。”</li>
+<li><strong>上线采用未披露</strong>：培训细节、采用率，来源未披露。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li><strong>来源未披露已发生的续费 / 扩单</strong>。只讲到复制的困境：企业通常说“这个功能很不错，你再帮我做 40 个功能吧。每个 agent 都要 FDE 自己去搭，而不是员工有需求、自己和 agent 交互、沉淀出 skill，还是堆人力。”</li>
+<li><strong>组织形态仍无共识</strong>：Lawted 团队只用 20 分钟就和一家全国 500 强的头部乳业公司达成合作，将在某个部门做 AI 转型试点；但“FDE 到底是更便宜的软件外包，还是真能带动一家公司 AI 转型？所谓的 AI 转型又该转成什么样子，什么是 AI native 的组织形态？FDE 们自己也没有共识。”</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（带口径）</h2>
+<ul>
+<li>猎聘统计：相关岗位平均年薪 40.8 万元；字节跳动、智谱华章等头部企业为 FDE 开出的月薪最高可达 8 万（界面引述猎聘统计，媒体观察未核验）</li>
+<li>魏去云央企项目总价接近 200 万元；上一个领英企业出海营销项目 12 万多元（受访者自报，未独立核验）</li>
+<li>麦肯锡研究：80% 的人认为 agent 能提效、仅 37% 的公司认为 agent 帮助公司提效、其中 75% 认为提效源于根据 agent 改变工作模式（Lawted 转述，未独立核验）</li>
+<li>每天 34 个班组把数据填进 Excel 发到微信；工厂报价核算成本需要 2–3 天；老板要求 AI 自动出图“一天出八张”；魏去云接手的央企子公司 600 人规模；Lawted 团队 20 分钟谈成全国 500 强头部乳业公司部门试点（以上均为原文陈述，未独立核验）</li>
+<li>以下内容本篇原文没有，成卡时已剔除，不得引用：各受访者项目的具体成本、验收标准、采用率、续费与扩单数字；“百万年薪”为招聘新闻口径、非本篇核实结论</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>进场先干认知对齐，不是先写代码</strong>：老板连豆包都没用过时，先下载一个豆包让他用，再谈项目。面试里回答「进场先干什么」，可用这个开场讲认知对齐先于技术部署。</li>
+<li><strong>做 agent，不做系统</strong>：Lawted 的失败对照是最干净的一组正反例子——做系统会陷入无尽维护、退定金收场；做 agent 才轻，配 GT 赛车队分身 agent 的例子。回答「方案怎么定」时直接用这组对照。</li>
+<li><strong>先甄别需求是许愿还是痛点</strong>：需求从股价与短视频里“听说”AI，跟从报价太慢、订单流失的业务痛点出发，是两种单子；再配“10 万买断、一次见效”的预算现实，回答「怎么判断一个单子接不接」。</li>
+<li><strong>用「老登加小登」回答独立 FDE 的获客结构</strong>：老登掌握渠道和资源，一张稚嫩的脸出现在桌上、天然信任度先低一截；顺势讲自己为什么优先进大厂 / 大团队。</li>
+<li><strong>预期管理是 FDE 的正式职能</strong>：知道 AI 的能力边界在哪、管理老板的预期，是写进岗位职责里的工作，不是附带的沟通技巧；AI 读不了 3D 模型、替代不了西门子仿真软件，就是现成的边界例子。</li>
+<li><strong>这张卡是拼图，不是单项目复盘</strong>：与 FDE-004 同形，按“现场拼图 + 正反例子”用，别当成某一个项目的交付战绩引用。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，中文语境里继 FDE-004 之后第二篇成色够硬的 FDE 现场口述合集，困难点非常具体。</strong> Lawted 第一个项目失败退定金的实录与 GT 赛车队 agent 交付成功的对照，是“做系统 vs 做 agent”最干净的一组正反例子。短板也明确：多客户拼贴、无单一项目全流程，客户公司名均未披露，薪酬与报价数字为受访者自报、未独立核验，麦肯锡数字为 Lawted 转述。按“现场拼图 + 正反例子”用，别按战绩引用。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>魏去云（原文原句）</strong>：“驻场许愿机、老板话疗师。”</p>
+<p><strong>Lawted（原文原句）</strong>：“我没想到2026年的3月还有人没用过豆包。”</p>
+<p><strong>老板（原文原句）</strong>：“如果这个系统哪怕宕机5分钟、10分钟，我整个公司就垮掉。”</p>
+<p><strong>Lawted（原文原句）</strong>：“只做系统，就会陷入无尽的维护，本质上还是软件外包。”“所以我说现在很多FDE不是FDE，只是会Codex的外包。”</p>
+<p><strong>Lawted（原文原句）</strong>：“做一个agent，所有人和agent交互，围绕agent工作。而不是做一个系统。这样维护起来会轻很多。”</p>
+<p><strong>陈容贤（原文原句）</strong>：“这个赛道现在已经固化得很明确了，必须‘老登加小登’的配置组合。”</p>
+<p><strong>小北（原文原句）</strong>：“你天天在那深挖人家的需求，他们会觉得好像要把他们取代了……要真全面转型，那本质就是利益的重组了，会更复杂。”</p>
+<p><strong>小北（原文原句）</strong>：“我们也想做大大的改造，但是最后就只能做一个小小的功能。”</p>
+<p><strong>小北（原文要点）</strong>：传统制造业更看重短期 ROI，不太有 AI 改造的意愿，“因为制造业毛利低，赚钱很辛苦。他们希望最好立刻就能降本或者赚钱，不然还不如拿这笔钱去投资股票。”</p>
+</blockquote>
+<p><em>摘录说明：标「原文原句」的为逐字引用，标「原文要点」的为归纳转述；原始出处（仅核验用）：https://www.jiemian.com/article/15406072.html（界面新闻·镜相工作室，李丹 / 胡苗；36kr 首发约 2026-12-01 未能独立核实，界面转载约 2026-12-03；客户公司名均未披露，薪酬与报价数字为受访者自报、未独立核验）</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 74 · A 级，国内榜第 6）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>24/30</td>
+<td>媒体深度报道，5 位具名受访者一手口述，困难点具体、有失败实录；但客户公司名均未披露，薪酬与报价数字为受访者自报、未独立核验，界面为转载、首发日期未能独立核实，扣 6 分</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>16/25</td>
+<td>7 环节覆盖 4 环实 + 3 环半：选场景、摸现场、开发交付、上线采用均有真实过程，定方案只有 GT agent 的方向、数据与集成只有断层描述、迭代扩单只有复制困境</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>17/20</td>
+<td>许愿式需求、Excel / 微信断层、AI 读不了 3D 模型、宕机 5 分钟、企二代推不动、利益重组、40 个功能堆人力，困难与解法一一对应；但无调优与失败的量化复盘（退定金一例除外）</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>8/15</td>
+<td>猎聘 40.8 万、月薪最高 8 万、央企近 200 万、领英 12 万多、麦肯锡 80% / 37% / 75% 均具体；但全为媒体引述或受访者自报，麦肯锡为 Lawted 转述，均未独立核验</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>9/10</td>
+<td>认知对齐先于部署、做 agent 不做系统、许愿式需求甄别、老登加小登获客结构、预期管理均可直接照做；扣 1 分因拼图型多客户拼贴、单一项目纵深不足</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ●（许愿式需求 vs 真实业务痛点）②摸现场 ●（Excel / 微信断层、老板无订阅习惯、干中学）③定方案 ◐（做 agent 的方向，POC 边界未披露）④数据与集成 ◐（数据断层、读不了 3D 模型，清洗与接口未披露）⑤开发交付 ●（退定金失败实录、GT 赛车队成功对照）⑥上线采用 ●（驻场许愿机、企二代推不动、利益重组）⑦迭代扩单 ◐（40 个功能堆人力，只有复制困境）</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自界面新闻·镜相工作室《FDE在中国：很热、很早、很乱》（记者李丹、编辑胡苗，36kr 首发约 2026-12-01、界面转载约 2026-12-03），引文均为短引并注明出处；原文未写的内容已逐项剔除，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>

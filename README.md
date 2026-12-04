@@ -65,6 +65,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | 编号 | 标题 | 来源 | 行业 | 评分 |
 |---|---|---|---|---|
 | [FDE-004](cases/FDE-004-china-entrepreneur-fde-truth.md) | 一天一万元疯抢 FDE，落地的残酷真相 | 《中国企业家》媒体深度报道 | 跨行业 | 78 · A |
+| [FDE-019](cases/FDE-019-jiemian-fde-in-china.md) | FDE在中国：很热、很早、很乱——5 位一线 FDE 的口述拼图 | 界面新闻·镜相工作室，媒体深度报道 | 跨行业 | 74 · A |
 
 ## 榜单与入选标准
 
