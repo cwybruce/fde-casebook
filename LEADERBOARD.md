@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-12-04（新增 FDE-019 界面新闻《FDE在中国：很热、很早、很乱》，74 分 · A 级，国内榜第 6；国内榜扩到 13 案，台账共 19 案，下一编号 FDE-020。5 位受访者一手口述拼图，与 FDE-004 同形；客户公司名均未披露，薪酬与报价数字为受访者自报未核验，麦肯锡数字为 Lawted 转述；36kr 首发日期未能独立核验）
+最近更新：2026-12-05（新增 FDE-020 @miles_mazy 转述芯片封测厂项目，67 分 · B 级，国内榜第 11；国内榜扩到 14 案，台账共 20 案，下一编号 FDE-021。miles 转述一位 95 后 FDE 同行的芯片测试厂项目，二手转述，当事人与工厂均匿名，数字全为转述口径未核验；上线采用空白，按 B 级观察读）
 
 ---
 
@@ -240,7 +240,21 @@
 
 总评：分数不高是因为它不是项目案例；但就"框架价值"单项论，它是国内材料里最值得先读的一篇。
 
-### 第 11 名 · [FDE-013 黄小木：AI + 幼儿园](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) — 66 分 · B 级（观察）
+### 第 11 名 · [FDE-020 @miles_mazy 转述：芯片封测厂，3 天驻场找到停机黑洞](cases/FDE-020-miles-mazy-chip-testing-fde.md) — 67 分 · B 级（观察）
+分类：项目型 ｜ 半导体制造（芯片封测）｜ 外部小团队 FDE 驻场交付 ｜ 强项环节 ②摸现场 ④数据与集成 ⑦迭代扩单
+原文：https://x.com/miles_mazy/status/2128676412596813983
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 18/30 | miles 为可信的一手从业者，但本案是其转述他人项目，当事人与工厂均匿名，数字经两手转述；过程细节具体（STDF、CP/FT、泰瑞达/爱德万）是可信度的主要支撑 |
+| 流程完整度 | 19/25 | 7 环节覆盖 5 环实 + 1 环半：选场景/摸现场/定方案/数据与集成/迭代扩单均实，开发交付只有演示结果，上线采用完全空白 |
+| 困难与解法密度 | 17/20 | 数据保密、STDF 二进制、停机成本、老板不信、每厂设备型号不一，困难与解法一一对应；但无调优与失败细节 |
+| 数字可核验性 | 4/15 | 纯利 200 万+、4 小时→15 分钟、毛利率 70%+、3 秒定位均具体但全为转述口径，无第三方核验、无准确率 |
+| 可迁移性 | 9/10 | 选最烧钱痛点、驻场当学徒、私有化打消顾虑、沉淀标准件、口碑获客五处可直接照做；扣 1 分因半导体场景专用性 |
+
+总评：中文语境里罕见的半导体制造 FDE 实录，四步闭环每一步都有具体动作与困难对照。按 B 级读，别按战绩引用；上线采用完全空白，试点之后的事一概不知。与 FDE-017（刺绣厂驻厂改道）对照读：同是制造业驻场，这篇胜在讲清了“小团队怎么拿单与复制”，017 胜在讲清了“路线走不通怎么改道”。
+
+### 第 12 名 · [FDE-013 黄小木：AI + 幼儿园](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) — 66 分 · B 级（观察）
 分类：项目型 ｜ 教育（幼儿教育）｜ 独立交付者 / 外部 FDE ｜ 强项环节 ②摸现场 ④数据与集成
 原文：https://x.com/ai_xiaomu/status/2119982061004210635
 
@@ -254,7 +268,7 @@
 
 总评：拆解极清的敏感行业落地骨架，但按 B 级读，别按战绩引用。引用时守住口径：投入成本与时间全为自报，第四节全天候采集为作者自承未做的构想，越狱本地模型与穿戴采集不可当成推荐做法。
 
-### 第 12 名 · [FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别](cases/FDE-018-luyufeng-customs-1039.md) — 65 分 · B 级（观察）
+### 第 13 名 · [FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别](cases/FDE-018-luyufeng-customs-1039.md) — 65 分 · B 级（观察）
 分类：项目型 ｜ 外贸报关 ｜ 外部 FDE 团队驻场交付 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa
 
@@ -268,7 +282,7 @@
 
 总评：当信号读，别当案例读。它的价值就一点：“资料长在现场”——识别要对着又杂又糊的真实数据迭代。数字全是演讲者自报，“3 小时变 5 分钟、70 元变 10 元”不要换算成百分比引用；和 FDE-017 合读才是完整的一课。
 
-### 第 13 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
+### 第 14 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
 分类：观察型 ｜ 汽车 ｜ 专家培训切入 ｜ 强项环节 ⑥上线采用
 原文：https://x.com/miles_mazy/status/2113624481759429118
 
@@ -301,7 +315,7 @@
 |---|---|---|---|---|
 | 张立行 [@bylixing](https://x.com/bylixing) | 跨境电商公司 Agent 架构师，一人搭完全公司 Agent 底座 | 中文语境第一篇甲方视角落地长文，二流解/信息税/分配先于考核的源头 | A | [FDE-005](cases/FDE-005-bylixing-agent-into-enterprise.md) |
 | 良竹 [@liangzhu_AI](https://x.com/liangzhu_AI) | 一线实践者，自述 14 年软件与项目经验 | 《掌控AI·FDE实战》系列，把 FDE 讲成可执行框架的中文作者 | A | [FDE-001](cases/FDE-001-liangzhu-fde-framework.md) |
-| [@miles_mazy](https://x.com/miles_mazy) | 大厂 AI 专家裸辞，做企业培训与落地 | 高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口 | A | [FDE-003](cases/FDE-003-miles-mazy-geely-training.md)、[FDE-010](cases/FDE-010-miles-mazy-data-cleaning.md)、[FDE-012](cases/FDE-012-miles-mazy-trusted-query.md) |
+| [@miles_mazy](https://x.com/miles_mazy) | 大厂 AI 专家裸辞，做企业培训与落地 | 高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口 | A | [FDE-003](cases/FDE-003-miles-mazy-geely-training.md)、[FDE-010](cases/FDE-010-miles-mazy-data-cleaning.md)、[FDE-012](cases/FDE-012-miles-mazy-trusted-query.md)、[FDE-020](cases/FDE-020-miles-mazy-chip-testing-fde.md) |
 | 智昊 [@cnzhihao](https://x.com/cnzhihao) | 杭州 FDE 落地交付者，CPA 出身，做高管 FDE 训练与企业主陪跑 | 首篇实录即资金报表流程改造（81 · A），选流程筛子与三层兜底讲得极实，待后续系列验证长期一手含量 | B | [FDE-009](cases/FDE-009-cnzhihao-funds-report.md) |
 | 黄小木 [@ai_xiaomu](https://x.com/ai_xiaomu) | 自述 T11 级工程师，分享 AIGC 经验与 FDE 踩坑案例 | 首篇幼儿园 AI 落地长文三方拆解极清，但交付证据薄、越狱与穿戴采集两处需打折，待后续系列验证长期一手含量 | B | [FDE-013](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) |
 | 芦宇峰 | 深空之序联合创始人兼 COO | 同一演讲拆出刺绣厂与报关两张现场卡（FDE-017/018），改道原因与采用话术讲得实，待后续系列验证长期一手含量 | B | [FDE-017](cases/FDE-017-luyufeng-embroidery-ai.md)、[FDE-018](cases/FDE-018-luyufeng-customs-1039.md) |

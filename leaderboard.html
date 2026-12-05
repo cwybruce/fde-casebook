@@ -133,7 +133,7 @@ footer a{min-height:40px;display:inline-flex;align-items:center}
 <p>热度榜排的是谁会炒，我们排的是<strong>一条案例到底能让人学到多少真东西</strong>。评分标准见 <a href="standards.html">STANDARDS.md</a>：硬门槛一票否决，100 分制五维评分（来源可信度 30 / 流程完整度 25 / 困难与解法密度 20 / 数字可核验性 15 / 可迁移性 10），分数与理由全部公开。</p>
 <p>榜单按<strong>海外 / 国内</strong>分开呈现——两边的 FDE 生态、信源形态和岗位结构差别很大，混排没有意义。案例榜之外另有<strong>人物榜</strong>（值得长期盯的一手来源），同样分国内/海外。</p>
 <p><strong>网页版（全部内容站内可读，原文核心段落已摘录进各案例页）</strong>：https://cwybruce.github.io/fde-casebook/</p>
-<p>最近更新：2026-12-04（新增 FDE-019 界面新闻《FDE在中国：很热、很早、很乱》，74 分 · A 级，国内榜第 6；国内榜扩到 13 案，台账共 19 案，下一编号 FDE-020。5 位受访者一手口述拼图，与 FDE-004 同形；客户公司名均未披露，薪酬与报价数字为受访者自报未核验，麦肯锡数字为 Lawted 转述；36kr 首发日期未能独立核验）</p>
+<p>最近更新：2026-12-05（新增 FDE-020 @miles_mazy 转述芯片封测厂项目，67 分 · B 级，国内榜第 11；国内榜扩到 14 案，台账共 20 案，下一编号 FDE-021。miles 转述一位 95 后 FDE 同行的芯片测试厂项目，二手转述，当事人与工厂均匿名，数字全为转述口径未核验；上线采用空白，按 B 级观察读）</p>
 <hr />
 </section><section class="content-section"><h2>一、海外案例榜</h2>
 <h3>第 1 名 · <a href="cases/FDE-002-openai-deployment-gap.html">FDE-002 OpenAI：删掉 90% 定制代码</a> — 92 分 · S 级</h3>
@@ -778,7 +778,47 @@ footer a{min-height:40px;display:inline-flex;align-items:center}
 </tbody>
 </table></div>
 <p>总评：分数不高是因为它不是项目案例；但就"框架价值"单项论，它是国内材料里最值得先读的一篇。</p>
-<h3>第 11 名 · <a href="cases/FDE-013-ai-xiaomu-kindergarten-ai.html">FDE-013 黄小木：AI + 幼儿园</a> — 66 分 · B 级（观察）</h3>
+<h3>第 11 名 · <a href="cases/FDE-020-miles-mazy-chip-testing-fde.html">FDE-020 @miles_mazy 转述：芯片封测厂，3 天驻场找到停机黑洞</a> — 67 分 · B 级（观察）</h3>
+<p>分类：项目型 ｜ 半导体制造（芯片封测）｜ 外部小团队 FDE 驻场交付 ｜ 强项环节 ②摸现场 ④数据与集成 ⑦迭代扩单
+原文：https://x.com/miles_mazy/status/2128676412596813983</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>18/30</td>
+<td>miles 为可信的一手从业者，但本案是其转述他人项目，当事人与工厂均匿名，数字经两手转述；过程细节具体（STDF、CP/FT、泰瑞达/爱德万）是可信度的主要支撑</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>19/25</td>
+<td>7 环节覆盖 5 环实 + 1 环半：选场景/摸现场/定方案/数据与集成/迭代扩单均实，开发交付只有演示结果，上线采用完全空白</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>17/20</td>
+<td>数据保密、STDF 二进制、停机成本、老板不信、每厂设备型号不一，困难与解法一一对应；但无调优与失败细节</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>4/15</td>
+<td>纯利 200 万+、4 小时→15 分钟、毛利率 70%+、3 秒定位均具体但全为转述口径，无第三方核验、无准确率</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>9/10</td>
+<td>选最烧钱痛点、驻场当学徒、私有化打消顾虑、沉淀标准件、口碑获客五处可直接照做；扣 1 分因半导体场景专用性</td>
+</tr>
+</tbody>
+</table></div>
+<p>总评：中文语境里罕见的半导体制造 FDE 实录，四步闭环每一步都有具体动作与困难对照。按 B 级读，别按战绩引用；上线采用完全空白，试点之后的事一概不知。与 FDE-017（刺绣厂驻厂改道）对照读：同是制造业驻场，这篇胜在讲清了“小团队怎么拿单与复制”，017 胜在讲清了“路线走不通怎么改道”。</p>
+<h3>第 12 名 · <a href="cases/FDE-013-ai-xiaomu-kindergarten-ai.html">FDE-013 黄小木：AI + 幼儿园</a> — 66 分 · B 级（观察）</h3>
 <p>分类：项目型 ｜ 教育（幼儿教育）｜ 独立交付者 / 外部 FDE ｜ 强项环节 ②摸现场 ④数据与集成
 原文：https://x.com/ai_xiaomu/status/2119982061004210635</p>
 <div class="table-scroll" tabindex="0"><table>
@@ -818,7 +858,7 @@ footer a{min-height:40px;display:inline-flex;align-items:center}
 </tbody>
 </table></div>
 <p>总评：拆解极清的敏感行业落地骨架，但按 B 级读，别按战绩引用。引用时守住口径：投入成本与时间全为自报，第四节全天候采集为作者自承未做的构想，越狱本地模型与穿戴采集不可当成推荐做法。</p>
-<h3>第 12 名 · <a href="cases/FDE-018-luyufeng-customs-1039.html">FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别</a> — 65 分 · B 级（观察）</h3>
+<h3>第 13 名 · <a href="cases/FDE-018-luyufeng-customs-1039.html">FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别</a> — 65 分 · B 级（观察）</h3>
 <p>分类：项目型 ｜ 外贸报关 ｜ 外部 FDE 团队驻场交付 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa</p>
 <div class="table-scroll" tabindex="0"><table>
@@ -858,7 +898,7 @@ footer a{min-height:40px;display:inline-flex;align-items:center}
 </tbody>
 </table></div>
 <p>总评：当信号读，别当案例读。它的价值就一点：“资料长在现场”——识别要对着又杂又糊的真实数据迭代。数字全是演讲者自报，“3 小时变 5 分钟、70 元变 10 元”不要换算成百分比引用；和 FDE-017 合读才是完整的一课。</p>
-<h3>第 13 名 · <a href="cases/FDE-003-miles-mazy-geely-training.html">FDE-003 @miles_mazy：吉利近 500 人培训现场</a> — 58 分 · B 级（观察）</h3>
+<h3>第 14 名 · <a href="cases/FDE-003-miles-mazy-geely-training.html">FDE-003 @miles_mazy：吉利近 500 人培训现场</a> — 58 分 · B 级（观察）</h3>
 <p>分类：观察型 ｜ 汽车 ｜ 专家培训切入 ｜ 强项环节 ⑥上线采用
 原文：https://x.com/miles_mazy/status/2113624481759429118</p>
 <div class="table-scroll" tabindex="0"><table>
@@ -960,7 +1000,7 @@ footer a{min-height:40px;display:inline-flex;align-items:center}
 <td>大厂 AI 专家裸辞，做企业培训与落地</td>
 <td>高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口</td>
 <td>A</td>
-<td><a href="cases/FDE-003-miles-mazy-geely-training.html">FDE-003</a>、<a href="cases/FDE-010-miles-mazy-data-cleaning.html">FDE-010</a>、<a href="cases/FDE-012-miles-mazy-trusted-query.html">FDE-012</a></td>
+<td><a href="cases/FDE-003-miles-mazy-geely-training.html">FDE-003</a>、<a href="cases/FDE-010-miles-mazy-data-cleaning.html">FDE-010</a>、<a href="cases/FDE-012-miles-mazy-trusted-query.html">FDE-012</a>、<a href="cases/FDE-020-miles-mazy-chip-testing-fde.html">FDE-020</a></td>
 </tr>
 <tr>
 <td>智昊 <a href="https://x.com/cnzhihao">@cnzhihao</a></td>
