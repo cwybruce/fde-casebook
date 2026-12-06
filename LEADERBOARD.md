@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-12-05（新增 FDE-020 @miles_mazy 转述芯片封测厂项目，67 分 · B 级，国内榜第 11；国内榜扩到 14 案，台账共 20 案，下一编号 FDE-021。miles 转述一位 95 后 FDE 同行的芯片测试厂项目，二手转述，当事人与工厂均匿名，数字全为转述口径未核验；上线采用空白，按 B 级观察读）
+最近更新：2026-12-06（新增 FDE-021 @miles_mazy 传统制造厂 FDE 项目，73 分 · A 级，国内榜第 8；国内榜扩到 15 案，台账共 21 案，下一编号 FDE-022。作者本人的一手项目，客户匿名、结果数字全无；“按住需求 + 大半个月理烂账”是传统企业 FDE 开局最干净的一课，按 A 级下限读）
 
 ---
 
@@ -198,7 +198,21 @@
 
 总评：制造业 FDE 上线采用的必读实录。引用时守住口径：数字全是媒体报道口径，3 人是转岗不是裁员；文章后半部分行业市场数字是背景信息，不得混入本案例引用。
 
-### 第 8 名 · [FDE-017 芦宇峰：诸暨刺绣厂，Computer Use 走不通，改标注 + 后训练](cases/FDE-017-luyufeng-embroidery-ai.md) — 72 分 · A 级
+### 第 8 名 · [FDE-021 @miles_mazy：传统制造厂 FDE，差点被逼退钱](cases/FDE-021-miles-mazy-factory-data-cleanup.md) — 73 分 · A 级
+分类：项目型 ｜ 传统制造 ｜ 外部小团队 FDE 驻场交付 ｜ 强项环节 ②摸现场 ④数据与集成
+原文：https://x.com/miles_mazy/status/2129228802546974963
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 24/30 | miles 一手从业者自述的本人项目；但客户匿名、数字全为自报、无第三方核验 |
+| 流程完整度 | 17/25 | 7 环节覆盖 4 环实 + 1 环半：选场景、摸现场、数据与集成均实，开发交付只有结果句，定方案只有“按住需求”，上线采用与迭代扩单完全空白 |
+| 困难与解法密度 | 18/20 | 个人微信大客户、“最终版”报价单、倒闭三年的老 OA 外包、老板周会吹牛、几万条乱码，困难与解法一一对应；但无调优与失败细节 |
+| 数字可核验性 | 4/15 | 只有“大半个月”“几万条”“几十个群”等模糊量词，无成本、准确率、节省工时、续费等可核验业务数字 |
+| 可迁移性 | 10/10 | 满分。按住需求、摸底三处断层、五步理数据清单、“模型越聪明错得越离谱”，任何传统企业都能直接照做 |
+
+总评：传统企业 FDE 开局标准动作最干净的一课。引用时守住口径：结果数字一个都没给，自动报价准确率、节省工时、成本、续费一概未披露；与 FDE-009/011 对照读，009 讲系统集成、011 讲“人”这一关，这篇讲开局。
+
+### 第 9 名 · [FDE-017 芦宇峰：诸暨刺绣厂，Computer Use 走不通，改标注 + 后训练](cases/FDE-017-luyufeng-embroidery-ai.md) — 72 分 · A 级
 分类：项目型 ｜ 传统制造（刺绣）｜ 外部 FDE 团队驻场交付 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa
 
@@ -212,7 +226,7 @@
 
 总评：国内榜少见的非互联网、非金融甲方现场卡。引用时守住口径：数字全是演讲者自报，700 多次是生成图的工艺错误数、不是准确率；与 FDE-011 的“先问最烦什么换信任”、FDE-014 的“不把采纳率作 KPI”并列采用环节三张牌；同一演讲的报关案另见 FDE-018。
 
-### 第 9 名 · [FDE-010 @miles_mazy：美妆企业数据清洗](cases/FDE-010-miles-mazy-data-cleaning.md) — 71 分 · A 级
+### 第 10 名 · [FDE-010 @miles_mazy：美妆企业数据清洗](cases/FDE-010-miles-mazy-data-cleaning.md) — 71 分 · A 级
 分类：方法型 ｜ 美妆（舆情分析 / 竞品调研 / 营销活动复盘）｜ FDE 落地交付 ｜ 强项环节 ④数据与集成
 原文：https://x.com/miles_mazy/status/2115006510979801566
 
@@ -226,7 +240,7 @@
 
 总评：数据环节的必读方法文，和 FDE-008 的 Eval 先行形成一线一证：008 讲结论上线前怎么考，010 讲结论的数据底座怎么洗干净。按"链路 + checklist"用，别按战绩引用。
 
-### 第 10 名 · [FDE-001 良竹：FDE 定义与三层漏斗](cases/FDE-001-liangzhu-fde-framework.md) — 68 分 · B 级（观察）
+### 第 11 名 · [FDE-001 良竹：FDE 定义与三层漏斗](cases/FDE-001-liangzhu-fde-framework.md) — 68 分 · B 级（观察）
 分类：框架型 ｜ 通用 ｜ 强项环节 ⑥上线采用
 原文：作者主页 https://x.com/liangzhu_AI （原帖直链待补）
 
@@ -240,7 +254,7 @@
 
 总评：分数不高是因为它不是项目案例；但就"框架价值"单项论，它是国内材料里最值得先读的一篇。
 
-### 第 11 名 · [FDE-020 @miles_mazy 转述：芯片封测厂，3 天驻场找到停机黑洞](cases/FDE-020-miles-mazy-chip-testing-fde.md) — 67 分 · B 级（观察）
+### 第 12 名 · [FDE-020 @miles_mazy 转述：芯片封测厂，3 天驻场找到停机黑洞](cases/FDE-020-miles-mazy-chip-testing-fde.md) — 67 分 · B 级（观察）
 分类：项目型 ｜ 半导体制造（芯片封测）｜ 外部小团队 FDE 驻场交付 ｜ 强项环节 ②摸现场 ④数据与集成 ⑦迭代扩单
 原文：https://x.com/miles_mazy/status/2128676412596813983
 
@@ -254,7 +268,7 @@
 
 总评：中文语境里罕见的半导体制造 FDE 实录，四步闭环每一步都有具体动作与困难对照。按 B 级读，别按战绩引用；上线采用完全空白，试点之后的事一概不知。与 FDE-017（刺绣厂驻厂改道）对照读：同是制造业驻场，这篇胜在讲清了“小团队怎么拿单与复制”，017 胜在讲清了“路线走不通怎么改道”。
 
-### 第 12 名 · [FDE-013 黄小木：AI + 幼儿园](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) — 66 分 · B 级（观察）
+### 第 13 名 · [FDE-013 黄小木：AI + 幼儿园](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) — 66 分 · B 级（观察）
 分类：项目型 ｜ 教育（幼儿教育）｜ 独立交付者 / 外部 FDE ｜ 强项环节 ②摸现场 ④数据与集成
 原文：https://x.com/ai_xiaomu/status/2119982061004210635
 
@@ -268,7 +282,7 @@
 
 总评：拆解极清的敏感行业落地骨架，但按 B 级读，别按战绩引用。引用时守住口径：投入成本与时间全为自报，第四节全天候采集为作者自承未做的构想，越狱本地模型与穿戴采集不可当成推荐做法。
 
-### 第 13 名 · [FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别](cases/FDE-018-luyufeng-customs-1039.md) — 65 分 · B 级（观察）
+### 第 14 名 · [FDE-018 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别](cases/FDE-018-luyufeng-customs-1039.md) — 65 分 · B 级（观察）
 分类：项目型 ｜ 外贸报关 ｜ 外部 FDE 团队驻场交付 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://www.infoq.cn/article/FckEhkVfCLoXg0jvaKBa
 
@@ -282,7 +296,7 @@
 
 总评：当信号读，别当案例读。它的价值就一点：“资料长在现场”——识别要对着又杂又糊的真实数据迭代。数字全是演讲者自报，“3 小时变 5 分钟、70 元变 10 元”不要换算成百分比引用；和 FDE-017 合读才是完整的一课。
 
-### 第 14 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
+### 第 15 名 · [FDE-003 @miles_mazy：吉利近 500 人培训现场](cases/FDE-003-miles-mazy-geely-training.md) — 58 分 · B 级（观察）
 分类：观察型 ｜ 汽车 ｜ 专家培训切入 ｜ 强项环节 ⑥上线采用
 原文：https://x.com/miles_mazy/status/2113624481759429118
 
@@ -315,7 +329,7 @@
 |---|---|---|---|---|
 | 张立行 [@bylixing](https://x.com/bylixing) | 跨境电商公司 Agent 架构师，一人搭完全公司 Agent 底座 | 中文语境第一篇甲方视角落地长文，二流解/信息税/分配先于考核的源头 | A | [FDE-005](cases/FDE-005-bylixing-agent-into-enterprise.md) |
 | 良竹 [@liangzhu_AI](https://x.com/liangzhu_AI) | 一线实践者，自述 14 年软件与项目经验 | 《掌控AI·FDE实战》系列，把 FDE 讲成可执行框架的中文作者 | A | [FDE-001](cases/FDE-001-liangzhu-fde-framework.md) |
-| [@miles_mazy](https://x.com/miles_mazy) | 大厂 AI 专家裸辞，做企业培训与落地 | 高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口 | A | [FDE-003](cases/FDE-003-miles-mazy-geely-training.md)、[FDE-010](cases/FDE-010-miles-mazy-data-cleaning.md)、[FDE-012](cases/FDE-012-miles-mazy-trusted-query.md)、[FDE-020](cases/FDE-020-miles-mazy-chip-testing-fde.md) |
+| [@miles_mazy](https://x.com/miles_mazy) | 大厂 AI 专家裸辞，做企业培训与落地 | 高频发布企业现场信号（车企培训、multi-agent 教学），观察头部企业需求的窗口 | A | [FDE-003](cases/FDE-003-miles-mazy-geely-training.md)、[FDE-010](cases/FDE-010-miles-mazy-data-cleaning.md)、[FDE-012](cases/FDE-012-miles-mazy-trusted-query.md)、[FDE-020](cases/FDE-020-miles-mazy-chip-testing-fde.md)、[FDE-021](cases/FDE-021-miles-mazy-factory-data-cleanup.md) |
 | 智昊 [@cnzhihao](https://x.com/cnzhihao) | 杭州 FDE 落地交付者，CPA 出身，做高管 FDE 训练与企业主陪跑 | 首篇实录即资金报表流程改造（81 · A），选流程筛子与三层兜底讲得极实，待后续系列验证长期一手含量 | B | [FDE-009](cases/FDE-009-cnzhihao-funds-report.md) |
 | 黄小木 [@ai_xiaomu](https://x.com/ai_xiaomu) | 自述 T11 级工程师，分享 AIGC 经验与 FDE 踩坑案例 | 首篇幼儿园 AI 落地长文三方拆解极清，但交付证据薄、越狱与穿戴采集两处需打折，待后续系列验证长期一手含量 | B | [FDE-013](cases/FDE-013-ai-xiaomu-kindergarten-ai.md) |
 | 芦宇峰 | 深空之序联合创始人兼 COO | 同一演讲拆出刺绣厂与报关两张现场卡（FDE-017/018），改道原因与采用话术讲得实，待后续系列验证长期一手含量 | B | [FDE-017](cases/FDE-017-luyufeng-embroidery-ai.md)、[FDE-018](cases/FDE-018-luyufeng-customs-1039.md) |

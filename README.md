@@ -37,6 +37,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-017](cases/FDE-017-luyufeng-embroidery-ai.md) | 芦宇峰：诸暨刺绣厂，Computer Use 走不通，改标注 + 后训练 | 芦宇峰，一手从业者自述（InfoQ） | 传统制造（刺绣） | 72 · A |
 | [FDE-018](cases/FDE-018-luyufeng-customs-1039.md) | 芦宇峰：义乌 1039 报关，杂糊照片里跑 Agent 识别 | 芦宇峰，一手从业者自述（InfoQ） | 外贸报关 | 65 · B |
 | [FDE-020](cases/FDE-020-miles-mazy-chip-testing-fde.md) | miles 转述：芯片封测厂，3 天驻场找到停机黑洞、私有化本地跑通 | @miles_mazy，二手转述（转述 95 后 FDE 同行项目） | 半导体制造（芯片封测） | 67 · B |
+| [FDE-021](cases/FDE-021-miles-mazy-factory-data-cleanup.md) | 传统制造厂 FDE，差点被逼退钱：先按住老板的“业务大脑”，花大半个月理烂账 | @miles_mazy，一手从业者自述 | 传统制造 | 73 · A |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
