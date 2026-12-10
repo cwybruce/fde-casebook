@@ -40,6 +40,7 @@ CASE_STEMS = [
     "FDE-019-jiemian-fde-in-china",
     "FDE-020-miles-mazy-chip-testing-fde",
     "FDE-021-miles-mazy-factory-data-cleanup",
+    "FDE-022-zhang-dafei-ai-coo",
 ]
 
 CSS = """

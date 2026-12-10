@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-022｜张大飞 AI COO：制造业公司三个月把组织协调交给 AI — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：制造业</li><li>模式：甲方内部自建</li><li>强项环节：⑥上线采用 ④数据与集成 ⑤开发交付</li></ul>
+    <h1>FDE-022｜张大飞 AI COO：制造业公司三个月把组织协调交给 AI</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>79</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">国内榜第 3</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：掘金长文《张大飞接管了公司 3 个月，从群里发通知的机器人，长成了全员向他汇报的 AI COO》，2026-12-09 12:35 UTC 发布。原文：https://juejin.cn/post/7717185984970113075</li>
+<li><strong>可信度</strong>：一手从业者自述。作者为该公司内部人员；公司自称 YC 中国 23 届被投企业、细分制造业赛道，公司名与作者姓名未披露。数字全部为作者自报，未独立核验；文中演示数据作者明示虚构，不得引用演示数字。</li>
+<li><strong>类型</strong>：项目型——甲方内部自建的组织协调 Agent，非外部 FDE 驻场交付</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：制造业 ｜ 模式：甲方内部自建 ｜ 强项环节：⑥上线采用 ④数据与集成 ⑤开发交付 ｜ 榜单评分：79 · A（国内榜第 3），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>一家制造业公司用三个月把名为“张大飞”的 AI 从群发通知机器人迭代成组织协调者：它接入飞书、ERP 与邮件，维护事项台账，按整点盘点在办事项并私聊推进；期间经历群发派活伤人、接口故障一天却编解释、测试数据进入生产台账、给老板连发 31 条私聊、把测试数量说错等真实事故，逐步形成私聊推进、同一份记忆、故障显性化、数字只从 ERP 来、沙盒改代码与自动回滚等治理规则。它的价值不在模型多聪明，而在采用与治理如何被事故一步步逼出来。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li>作者没有先做个人助手，而是选择组织协调：个人上下文分散、私密且难验证；组织上下文有边界、已数字化、目标可验证。</li>
+<li>制造业的飞书承载协作、ERP 承载事实、邮件承载外部往来，三者被作者估为组织 90% 以上上下文。</li>
+<li>成本、收益金额与 ROI：来源未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li>客户、供应商、代工厂、来料、产线、品质与研发链条长、断层多；但物料、批次、检验和出入库必须落入 ERP 结构化数据，事实层现成。</li>
+<li>现场看到的、电话里谈的和尚未说出口的信息仍在系统外，AI 看不见，这是作者明示的边界。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li>POC 边界、签字验收标准与正式时间表：来源未披露。</li>
+<li>实际路径是五版迭代：9 月初群发通知；10 月中改为私聊、事项台账与同一份记忆；10 月下旬整点盘点并自行拍板推进；11 月接入邮件；12 月在围栏内修改系统。每版主要由真实事故或同事反馈逼出来。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li>飞书、ERP、邮件在 11 月接齐。事项不再只是当日待办，而是带负责人、承诺、跟进历史和关闭证据的持续对象；同一人在私聊、群聊与 ERP 侧边栏的上下文共用一份记忆。</li>
+<li>一次中文名进入 HTTP 请求头，导致 ERP 查询失败整整一天；AI 没有明确报告系统故障，而是给出含糊解释。另一次测试数据写进生产台账，系统把不存在的同事当真人汇报。</li>
+<li>由此立下两条规则：系统故障必须显性呈现；数字只从 ERP 来，AI 只解读、不自行计算。触发后一条规则的事故，是分批读取测试数据时把数量说错。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li>初期使用便宜小模型且关闭思考，系统表现不主动；后来换更强模型并打开思考。三个月先后用过 Claude、DeepSeek、Gemini，作者结论是模型可换，上下文与规则更难替代。</li>
+<li>12 月 5 日至 9 日，AI 自己合并上线 7 个改动，其中 6 个改 ERP、1 个改自身盯产线代码。流程为隔离沙盒改代码、全员群公示 5 分钟、无人反对后上线、检查不通过自动回滚。</li>
+<li>围栏包括：鉴权、权限、身份与发版代码不可触碰；删数据直接拒绝；任一同事回复“暂停”即停。evals 细节：来源未披露。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li>群发长消息的采用问题很具体：被点名的人不舒服，没被点名的人不看；132 条建议中有 109 条停在等待采纳。改法是每人一条私聊，只说其名下事项。</li>
+<li>主动性靠机制而非性格：事项台账加整点闹钟，系统定期盘点全公司在办事项并推进；卡住数个工作日、催三轮无进展后，改为直接问人、约会或写入老板简报。</li>
+<li>上线首日为确认完成标准给老板连发 31 条私聊，当晚改成合并进早报一次问完。群消息能力曾被全关，导致当面要求发群时系统擅自改私聊；后立规：自发起催办只走私聊，人当面要求且双方都在群里时才可发群。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li>续费、扩单与外部复制：来源未披露，这是内部自建项目。</li>
+<li>沉淀物是开源的“飞书 + AI COO + ERP”代码，数据不开。作者明示边界：现场事项看不见，涉及钱和审批必须有人明确指示，系统仍会犯错。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部为作者自报，未独立核验）</h2>
+<ul>
+<li>9 月 3 日上岗，文章发表时三个月出头。</li>
+<li>改私聊以来发出 1,030 条私聊，覆盖 15 位同事：501 条早上派活、213 条收工跟进、82 条催办、234 条替同事询问同事。</li>
+<li>登记跟进 420 件，已关闭 180 件；群聊摘要 886 份；29 个品质议题中 4 个由 AI 开；研发上报 335 条进展。</li>
+<li>132 条建议中 109 条等待采纳；自己合并上线 7 个改动。</li>
+<li>成本、节省工时、准确率、收入或利润影响：来源未披露。演示数据为虚构，不得引用。</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>Agent 上线没人用，先改触达方式</strong>：群发点名制造压力且覆盖无效，私聊只说本人名下事项；等待采纳的建议很难形成行动闭环。</li>
+<li><strong>故障与幻觉要靠系统规则治理</strong>：故障必须显性报错，不能让模型编解释；业务数字应由 ERP 等事实系统提供，AI 负责解读而非心算。</li>
+<li><strong>主动性是机制</strong>：持续事项台账加定时盘点，比要求模型“更主动”可靠；催办也要有升级与换办法的规则。</li>
+<li><strong>让 AI 改生产系统，先建围栏</strong>：沙盒、公示、自动回滚、暂停词，以及权限与发版代码隔离，构成可讨论的最低治理组合。</li>
+<li><strong>与 FDE-005 对照读</strong>：同为甲方内部自建，005 更重选型与成本，本案更重采用、汇报关系与治理；与 FDE-009/011 对照，则分别补系统集成、人的信任和组织治理。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学。</strong> 理由：这是近 48 小时内罕见的完整三月实录，困难多为真实事故，解法链也完整：私聊加事项台账、同一份记忆、整点盘点、故障显性化、数字只从 ERP 来、沙盒改代码与自动回滚。短板是公司与作者匿名、数字全为自报、成本和业务收益未披露，且属于甲方内部自建而非外部 FDE 驻场；引用时应按一手自述读，不当作已审计业绩。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（原文短引）</strong>：“等人点头的建议，约等于没提。”</p>
+<p><strong>作者（原文短引）</strong>：“系统故障必须长得像系统故障。”</p>
+<p><strong>作者（原文短引）</strong>：“主动不是性格，是机制。”</p>
+</blockquote>
+<p><em>摘录说明：以上为短引；完整原文见 https://juejin.cn/post/7717185984970113075 。公司名与作者姓名未披露，全部数字为作者自报，未独立核验；演示数据为虚构。</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 79 · A 级，国内榜第 3）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>23/30</td>
+<td>公司内部人员一手自述，事故与迭代过程具体；但公司和作者匿名，数字全为自报，无第三方核验</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>20/25</td>
+<td>选场景、数据集成、开发交付与上线采用较实；POC 验收、成本收益和扩单未披露</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>18/20</td>
+<td>群发伤人、接口哑火、测试数据进生产、连发私聊、数量说错等事故与规则一一对应</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>8/15</td>
+<td>消息、事项、摘要和改动数量具体；但全为自报，无成本、准确率与业务收益</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>10/10</td>
+<td>私聊推进、事项台账、故障显性化、事实系统供数和改代码围栏均可直接迁移</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ● ②摸现场 ◐ ③定方案 ◐ ④数据与集成 ● ⑤开发交付 ● ⑥上线采用 ● ⑦迭代扩单 ○</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 2026-12-09 的掘金长文；引文均为短引并注明出处。原文未写的内容已标明未披露，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
