@@ -39,6 +39,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-020](cases/FDE-020-miles-mazy-chip-testing-fde.md) | miles 转述：芯片封测厂，3 天驻场找到停机黑洞、私有化本地跑通 | @miles_mazy，二手转述（转述 95 后 FDE 同行项目） | 半导体制造（芯片封测） | 67 · B |
 | [FDE-021](cases/FDE-021-miles-mazy-factory-data-cleanup.md) | 传统制造厂 FDE，差点被逼退钱：先按住老板的“业务大脑”，花大半个月理烂账 | @miles_mazy，一手从业者自述 | 传统制造 | 73 · A |
 | [FDE-022](cases/FDE-022-zhang-dafei-ai-coo.md) | 张大飞 AI COO：制造业公司三个月把组织协调交给 AI | 公司内部人员一手自述（掘金） | 制造业 | 79 · A |
+| [FDE-023](cases/FDE-023-rajesh-medampudi-zero-reuse.md) | 第一个驻场交付上线了，平台复用率却是 0% | Rajesh Medampudi，一手从业者自述 | 建筑 / 室内装修 | 64 · B |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
