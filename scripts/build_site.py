@@ -42,6 +42,7 @@ CASE_STEMS = [
     "FDE-021-miles-mazy-factory-data-cleanup",
     "FDE-022-zhang-dafei-ai-coo",
     "FDE-023-rajesh-medampudi-zero-reuse",
+    "FDE-024-camunda-legacy-migration",
 ]
 
 CSS = """

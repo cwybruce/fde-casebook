@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-024｜Camunda：复杂遗留流程迁移，设计与构建从 1,100 多小时压到约 48 小时 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：企业流程现代化（客户行业未披露）</li><li>模式：厂商 FDE 驻场</li><li>强项环节：②摸现场 ⑤开发交付</li></ul>
+    <h1>FDE-024｜Camunda：复杂遗留流程迁移，设计与构建从 1,100 多小时压到约 48 小时</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>68</strong><span>/ 100</span></div>
+      <span class="grade grade-b">B 级</span>
+      <span class="rank">海外榜第 7</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：Camunda 官方博客《The Orchestrators: Inside the Build with Shay Matasaro》，2026-12-11 发布。作者 Shay Matasaro 为 Camunda 美洲 FDE 团队负责人。原文：https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/</li>
+<li><strong>可信度</strong>：厂商官方访谈、一手负责人自述。客户未具名，属 Camunda 员工 AI 采用系列的宣传性访谈；全部数字为厂商自报，未独立核验。</li>
+<li><strong>类型</strong>：项目型——FDE 驻场把客户复杂遗留工作流迁到 Camunda，用 ProcessOS 生成现状模型、专家三轮反馈定目标态</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：企业流程现代化（客户行业未披露）｜ 模式：厂商 FDE 驻场 ｜ 强项环节：②摸现场 ⑤开发交付 ｜ 榜单评分：68 · B（海外榜第 7），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>Camunda 美洲 FDE 负责人 Shay Matasaro 讲了一个客户遗留流程迁移：这类迁移通常要 9–12 个月人工重建模，ProcessOS 读遗留系统导出后生成现状模型，客户专家评为 90–95% 正确，三轮反馈后批准目标态；FDE 把生成流程对着客户系统端到端跑通、未改流程本身，只补了 REST 调用、PDF 生成与邮件的 Java 代码。设计与构建约 48 小时（对比 1,100 多小时），厂商称保守调整后仍快 77%、全项目工作量约少 35 倍；首个结果出来后，客户集团其他部门主动要求同样的迁移。困难同样具体：早期版本会编造流程步骤填空、文档过时就自信地建错模、进度卡在专家有多少时间审。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li>场景是把一个复杂遗留工作流迁到 Camunda；Camunda FDE 的一般打法是与客户把业务目标转成待重构流程的路线图，再逐个建。</li>
+<li>路线图决策靠原型：候选流程几天内做出可运行版本，客户看着跑起来的东西决定下一步投什么。</li>
+<li>为什么先选这个流程、ROI 怎么算：来源未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li>摸现场方式反转：专家原以为第一次评审是被访谈，结果是拿到自己流程的生成模型、被要求纠错，作者称这样更快。</li>
+<li>困难一：早期版本在源材料有缺口时编造流程步骤填空。解法：把每个无依据的猜测改成给专家的问题，幻觉变成评审清单。</li>
+<li>困难二：文档过时或与实际做法矛盾时，AI 会自信地把错误流程建模；只有专家评审能抓住，输入质量决定输出上限。</li>
+<li>困难三：节奏取决于专家能投入多少时间审——专家时间是瓶颈。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li>目标态经专家三轮反馈后批准。</li>
+<li>POC 边界、验收标准与合同口径：来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li>ProcessOS 读遗留系统的导出，生成现状模型；专家评 90–95% 正确，一位专家称约 90% 的重建模工作做对了。</li>
+<li>FDE 只补了 Java 代码做 REST 调用、PDF 生成与邮件；权限、合规与接口细节：来源未披露。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li>生成流程对着客户系统端到端跑通，且未改动流程本身。</li>
+<li>设计与构建约 48 小时，对比通常 1,100 多小时；厂商称保守调整后快 77%、全项目工作量约少 35 倍（自报，未独立核验；48 小时只覆盖设计与构建，不是全项目周期）。</li>
+<li>编码智能体写大部分 worker、集成与测试，FDE 时间转到设计、评审与客户决策。</li>
+<li>模型一换结果就变：同一发现流程在更新模型上重跑，找到了早先漏掉的任务与定时器；团队因此在模型变更时重跑。</li>
+<li>建议把 prompt 与 skill 当版本化代码，配自动化检查与 evals 防回归；日报里同时报 token 成本。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li>培训、采用率与组织阻力：来源未披露。只知专家参与了三轮反馈并批准目标态。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li>首个结果后，客户集团其他部门主动要求同样的迁移——扩单信号真实，但金额、续费与后续交付：来源未披露。</li>
+<li>现场发现的问题直达核心产品团队，作者称周一发现的缺口几天内可变产品改动。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部为厂商自报，未独立核验）</h2>
+<ul>
+<li>同类迁移通常 9–12 个月人工重建模；本案设计与构建约 48 小时，对比 1,100 多小时。</li>
+<li>现状模型专家评分 90–95% 正确；目标态三轮反馈批准。</li>
+<li>厂商口径：保守调整后快 77%、全项目工作量约少 35 倍。</li>
+<li>客户名、行业、合同金额、成本与上线后收益：来源未披露。</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>先给模型再访谈</strong>：把生成现状模型递给专家纠错，比从零访谈更快；摸现场的产出物可以是待纠错的草稿，不是问卷。</li>
+<li><strong>无依据就写成问题</strong>：抽取类 prompt 加一条规则——原文没写的，写成给人的问题、永不写成事实，幻觉直接变评审清单。</li>
+<li><strong>专家时间是真瓶颈</strong>：生成再快，评审排不上就全卡住；排期先锁专家评审窗口。</li>
+<li><strong>模型变更要重跑发现</strong>：换模型会找到旧模型漏掉的任务与定时器，prompt/skill 版本化 + evals 是防回归底线。</li>
+<li><strong>数字守口径</strong>：48 小时是设计与构建段，不是 9–12 个月全程的等价替换；引用时别把段速度说成项目速度。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，B 级观察。</strong> 理由：近 48 小时内少见的具名 FDE 负责人一手迁移实录，困难与解法都具体（编造步骤、过时文档、专家瓶颈、模型变更重跑），三轮反馈定目标态与扩单信号也真实。短板是厂商宣传访谈、客户匿名、数字全为自报，选场景理由、验收、上线采用与金额基本空白。按 B 级读方法，别按战绩引用 35 倍。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（原文短引）</strong>："If the source doesn't state it, write it as a question for a human, never as a fact."</p>
+<p><strong>作者（原文短引）</strong>："garbage in, garbage out"</p>
+</blockquote>
+<p><em>摘录说明：以上为短引；完整原文见 https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/ 。客户未具名，全部数字为厂商自报，未独立核验。</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 68 · B 级，海外榜第 7）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>20/30</td>
+<td>FDE 负责人具名一手自述；但为厂商宣传访谈、客户匿名、数字全为自报</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>15/25</td>
+<td>摸现场、开发交付与扩单信号有实据；选场景理由、验收、上线采用基本空白</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>16/20</td>
+<td>编造步骤、过时文档、专家瓶颈、模型变更重跑四处困难均有对应解法</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>8/15</td>
+<td>48 小时、90–95%、三轮反馈具体；但口径为厂商自报且段与全程易混读</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>9/10</td>
+<td>先给模型纠错、无依据写成问题、锁专家窗口均可直接照做</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ◐ ②摸现场 ● ③定方案 ◐ ④数据与集成 ◐ ⑤开发交付 ● ⑥上线采用 ○ ⑦迭代扩单 ◐</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 2026-12-11 的 Camunda 官方博客；引文均为短引并注明出处。原文未写的内容已标明未披露，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>

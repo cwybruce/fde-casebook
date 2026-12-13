@@ -40,6 +40,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-021](cases/FDE-021-miles-mazy-factory-data-cleanup.md) | 传统制造厂 FDE，差点被逼退钱：先按住老板的“业务大脑”，花大半个月理烂账 | @miles_mazy，一手从业者自述 | 传统制造 | 73 · A |
 | [FDE-022](cases/FDE-022-zhang-dafei-ai-coo.md) | 张大飞 AI COO：制造业公司三个月把组织协调交给 AI | 公司内部人员一手自述（掘金） | 制造业 | 79 · A |
 | [FDE-023](cases/FDE-023-rajesh-medampudi-zero-reuse.md) | 第一个驻场交付上线了，平台复用率却是 0% | Rajesh Medampudi，一手从业者自述 | 建筑 / 室内装修 | 64 · B |
+| [FDE-024](cases/FDE-024-camunda-legacy-migration.md) | 复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时 | Camunda 官方博客，FDE 负责人自述 | 企业流程现代化 | 68 · B |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
