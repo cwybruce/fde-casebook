@@ -3,7 +3,7 @@
 - **来源**：Microsoft News 官方新闻稿《Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI》，2026-11-09；微软官方特写《At Northern Trust, finance experts and Microsoft engineers partner to move faster on AI》，2026-11-09。新闻稿：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/ ；特写：https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai/
 - **可信度**：官方博客 / 厂商发布（微软与客户联合发布，具名客户 + 具名 FDE 负责人；数字为厂商公布口径、新闻稿以脚注标注方法，未经第三方审计；属厂商发布口径，但有生产实测方法与受控测试口径，比纯 PR 稿硬一档）
 - **类型**：项目型——单一客户（北方信托）机构开户智能体的生产交付实录
-- **分类**：项目型 ｜ 行业：金融（资产托管 / 资产服务）｜ 模式：大厂 FDE 团队驻场 ｜ 强项环节：⑤开发交付 ④数据与集成 ｜ 榜单评分：72 · A（海外榜第 5），见 [LEADERBOARD.md](../LEADERBOARD.md)
+- **分类**：项目型 ｜ 行业：金融（资产托管 / 资产服务）｜ 模式：大厂 FDE 团队驻场 ｜ 强项环节：⑤开发交付 ④数据与集成 ｜ 榜单评分：72 · A（海外榜第 6），见 [LEADERBOARD.md](../LEADERBOARD.md)
 
 ## 一句话摘要
 
@@ -80,7 +80,7 @@
 
 *摘录说明：标「原文原句」的为逐字引用，标「原文要点」的为归纳转述；原始出处（仅核验用）：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/ 、https://news.microsoft.com/source/features/digital-transformation/northern-trust-finance-microsoft-partner-ai/*
 
-## 评分与维度分析（总分 72 · A 级，海外榜第 5）
+## 评分与维度分析（总分 72 · A 级，海外榜第 6）
 
 | 维度 | 分数 | 分析 |
 |---|---|---|

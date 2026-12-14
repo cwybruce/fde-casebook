@@ -3,7 +3,7 @@
 - **来源**：Rajesh Medampudi 个人博客《Our first forward-deployed build reused 0% of our platform》，2026-12-07 发布。原文：https://rajesh.medampudi.com/blog/first-fde-deployment-zero-reuse/
 - **可信度**：一手从业者自述。作者具名复盘自家团队的第一个真实驻场交付；客户为匿名建筑与室内装修公司，公司名、合同金额、成本与收益均未披露。全部数字为作者自报，未独立核验。
 - **类型**：项目型——创业团队为客户在 ERPNext 上定制物料管控系统，并复盘其平台复用失败
-- **分类**：项目型 ｜ 行业：建筑 / 室内装修 ｜ 模式：创业团队交付 ｜ 强项环节：⑦迭代扩单 ⑤开发交付 ｜ 榜单评分：64 · B（海外榜第 8），见 [LEADERBOARD.md](../LEADERBOARD.md)
+- **分类**：项目型 ｜ 行业：建筑 / 室内装修 ｜ 模式：创业团队交付 ｜ 强项环节：⑦迭代扩单 ⑤开发交付 ｜ 榜单评分：64 · B（海外榜第 9），见 [LEADERBOARD.md](../LEADERBOARD.md)
 
 ## 一句话摘要
 
@@ -71,7 +71,7 @@
 
 *摘录说明：以上为短引；完整原文见 https://rajesh.medampudi.com/blog/first-fde-deployment-zero-reuse/ 。客户匿名，全部数字为作者自报，未独立核验。*
 
-## 评分与维度分析（总分 64 · B 级，海外榜第 8）
+## 评分与维度分析（总分 64 · B 级，海外榜第 9）
 
 | 维度 | 分数 | 分析 |
 |---|---|---|

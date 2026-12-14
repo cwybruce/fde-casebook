@@ -3,7 +3,7 @@
 - **来源**：Camunda 官方博客《The Orchestrators: Inside the Build with Shay Matasaro》，2026-12-11 发布。作者 Shay Matasaro 为 Camunda 美洲 FDE 团队负责人。原文：https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/
 - **可信度**：厂商官方访谈、一手负责人自述。客户未具名，属 Camunda 员工 AI 采用系列的宣传性访谈；全部数字为厂商自报，未独立核验。
 - **类型**：项目型——FDE 驻场把客户复杂遗留工作流迁到 Camunda，用 ProcessOS 生成现状模型、专家三轮反馈定目标态
-- **分类**：项目型 ｜ 行业：企业流程现代化（客户行业未披露）｜ 模式：厂商 FDE 驻场 ｜ 强项环节：②摸现场 ⑤开发交付 ｜ 榜单评分：68 · B（海外榜第 7），见 [LEADERBOARD.md](../LEADERBOARD.md)
+- **分类**：项目型 ｜ 行业：企业流程现代化（客户行业未披露）｜ 模式：厂商 FDE 驻场 ｜ 强项环节：②摸现场 ⑤开发交付 ｜ 榜单评分：68 · B（海外榜第 8），见 [LEADERBOARD.md](../LEADERBOARD.md)
 
 ## 一句话摘要
 
@@ -72,7 +72,7 @@ Camunda 美洲 FDE 负责人 Shay Matasaro 讲了一个客户遗留流程迁移�
 
 *摘录说明：以上为短引；完整原文见 https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/ 。客户未具名，全部数字为厂商自报，未独立核验。*
 
-## 评分与维度分析（总分 68 · B 级，海外榜第 7）
+## 评分与维度分析（总分 68 · B 级，海外榜第 8）
 
 | 维度 | 分数 | 分析 |
 |---|---|---|

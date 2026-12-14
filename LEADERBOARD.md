@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-12-13（新增 FDE-024 Camunda 遗留流程迁移实录，68 分 · B 级，海外榜第 7，FDE-023 顺延第 8；海外榜扩到 8 案，台账共 24 案，下一编号 FDE-025。厂商宣传访谈、客户未具名、数字全为厂商自报；价值在先给模型纠错与无依据写成问题，不按 35 倍战绩引用）
+最近更新：2026-12-14（新增 FDE-025 Carbon Arc 数据管道工厂，75 分 · A 级，海外榜第 5，FDE-015/007/024/023 顺延第 6–9；海外榜扩到 9 案，台账共 25 案，下一编号 FDE-026。厂商渠道自述、非驻场 FDE、数字全为自报；价值在评审瓶颈与代码/Agent 分工，不按 59 天变 2.5 小时引用，端到端中位 36 天）
 
 ---
 
@@ -68,7 +68,21 @@
 
 总评：按访谈读，别按复盘读。价值在订阅定价与全旅程客户成功设计；70% 是上限口径，1000:1 是愿景，筛查摘要里的农户互动提升 6 倍原文没有，已剔除。
 
-### 第 5 名 · [FDE-015 北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天](cases/FDE-015-northern-trust-microsoft-onboarding.md) — 72 分 · A 级
+### 第 5 名 · [FDE-025 Carbon Arc：数据管道工厂，生成压到 2.5 小时，瓶颈转到人评审](cases/FDE-025-carbon-arc-data-pipeline-factory.md) — 75 分 · A 级
+分类：方法型 ｜ 数据基础设施 ｜ 平台侧交付自动化（非驻场）｜ 强项环节 ④数据与集成 ⑤开发交付
+原文：https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 22/30 | Carbon Arc 具名合著、平台负责人署名；但为 AWS 渠道文且有准确性免责，数字全为自报 |
+| 流程完整度 | 17/25 | 选场景、定方案、数据集成、开发交付、迭代均有实据；无驻场摸现场、客户侧采用空白 |
+| 困难与解法密度 | 16/20 | 经验在人脑、Agent 无治理、编排不可解释、评审瓶颈四处困难均有对应解法 |
+| 数字可核验性 | 11/15 | 样本量、中位数、时间窗与早期信号标注齐全；但无第三方复核、收入口径缺失 |
+| 可迁移性 | 9/10 | 评审容量设计、代码/Agent 分工、历史资产当考题均可直接照做 |
+
+总评：当交付工程化方法读，别按标题读。2.5 小时只是代码生成段，端到端中位 36 天；生成变快后瓶颈转到人评审，是本案最值钱的一句。
+
+### 第 6 名 · [FDE-015 北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天](cases/FDE-015-northern-trust-microsoft-onboarding.md) — 72 分 · A 级
 分类：项目型 ｜ 金融（资产托管 / 资产服务）｜ 大厂 FDE 团队驻场 ｜ 强项环节 ⑤开发交付 ④数据与集成
 原文：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/
 
@@ -82,7 +96,7 @@
 
 总评：微软 Frontier Company 首个有名有姓的受监管金融业生产案例，按 A 级下限读，别按战绩引用。F1 口径以新闻稿脚注为准（7 个代表性真实匿名历史工作簿受控测试）；COO 的「不会让 AI 自己去做 1 亿美元的支付」是受监管行业上 AI 的划线句。
 
-### 第 6 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
+### 第 7 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
 分类：推广型 ｜ 银行（金融服务）｜ 厂商协助的大规模内部推广 ｜ 强项环节 ⑥上线采用 ③定方案
 原文：https://openai.com/index/bbva-collaboration-expansion/
 
@@ -96,7 +110,7 @@
 
 总评：当推广骨架读，别当复盘读。120000 人是扩展中目标不是已完成战绩；cases.md 的 83% 周活跃、2 万多个定制助手原文没有，以原文的 80% 以上日活与数千个定制 GPT 为准。
 
-### 第 7 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
+### 第 8 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
 分类：项目型 ｜ 企业流程现代化（客户行业未披露）｜ 厂商 FDE 驻场 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/
 
@@ -110,7 +124,7 @@
 
 总评：当摸现场方法读，别当战绩读。48 小时只覆盖设计与构建段，不是 9–12 个月全程的等价替换；快 77% 与工作量约少 35 倍为厂商自报口径。
 
-### 第 8 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
+### 第 9 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
 分类：项目型 ｜ 建筑 / 室内装修 ｜ 创业团队交付 ｜ 强项环节 ⑦迭代扩单 ⑤开发交付
 原文：https://rajesh.medampudi.com/blog/first-fde-deployment-zero-reuse/
 
