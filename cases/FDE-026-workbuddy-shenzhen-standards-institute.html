@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-026｜WorkBuddy × 深圳市标准技术研究院：先发文、再验真，把专家判断装进系统 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：标准/检测认证（知识型机构）</li><li>模式：工具原厂 FDE + 企业微信生态</li><li>强项环节：②摸现场 ⑥上线采用 ④数据与集成</li></ul>
+    <h1>FDE-026｜WorkBuddy × 深圳市标准技术研究院：先发文、再验真，把专家判断装进系统</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>79</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">国内榜第 4</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：王鹏（腾讯研究院资深专家）《WorkBuddy 企业版是如何进入一个组织的？》，2026-12-14 18:05 发布；素材来自深流研究所《2 万字实录：中国制造“隐形战友”的 AI 革命》（山杉）。原文：https://dujian.net/content/46c1dcf4a0</li>
+<li><strong>可信度</strong>：厂商研究院现场观察（腾讯研究院贴身观察自家 WorkBuddy + 企业微信联合 FDE 团队，客户深圳市标准技术研究院具名）。全部效果数字为作者/厂商口径，未独立核验；文末带 WorkBuddy 产品与 FDE 认证推广，引用须守口径。</li>
+<li><strong>类型</strong>：项目型——工具原厂 FDE 团队进知识型组织，几个月试点从三个所扩到全院自愿加入</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：标准/检测认证（知识型机构）｜ 模式：工具原厂 FDE + 企业微信生态 ｜ 强项环节：②摸现场 ⑥上线采用 ④数据与集成 ｜ 榜单评分：79 · A（国内榜第 4），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>400 多人、硕博过半、几十年攒下约五亿条数据的深圳市标准技术研究院，2026 年下半年由 WorkBuddy 与企业微信联合 FDE 团队帮其落地 AI 办公。进场不先要需求清单，先读院里发的文件：领导班子开三天会定下谁拍板、试点从哪开始、出问题归谁管、安全合规找谁签，先从三个试点分级推进。第一次见面研究员说不出需求，直到有人提起手头筛查上万家对象的活——团队 5 分钟做出技能，40 分钟跑完一千多家（人工一周约一千家）。推进顺序固定三步：先管项目（智能表格）、再沉淀知识（微盘与知识空间）、最后才进 AI 生产（专家智能体与技能）。几个月后作者报：人工一个月的活一天跑完、标准从几周变小时级、企业微信每天 83% 高频使用、WorkBuddy 每天上千个任务（均为作者口径，未独立核验）。真正的困难不在工具：专家判断只在脑子里、员工怕经验被蒸馏后被替代、TBT 所内部测评只打 65 分——解法分别是让专家坐到屏幕前一条条讲规则、个人 AI 智慧资本与技能署名、进办公室待一天两小时摆出能管项目的表。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li>选第一件活的三条标准：规则清楚、重复量大、结果好验收——比「场景重不重要」实用。开场活是筛查上万家对象信息，人工一条条看、一周约一千家，5 分钟做成技能、40 分钟跑完一千多家，当场验真。</li>
+<li>各所共同点：跑得顺的都是先找到本所最烦的那件重复活，而不是先学工具怎么用。</li>
+<li>投入与 ROI 算账：来源只讲院里资金有限、每笔投入算得很细，具体金额与 ROI 未披露。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li>进场第一件事是读文件，不是收需求清单。院里 2025 年春节后拉学习小组每天用每天汇报，2026 年初把市面智能体几乎试遍，曾试推另一款 AI 办公产品后转向腾讯小范围试用；领导班子开三天会、发正式文件，定拍板人、试点、安全合规签字人。</li>
+<li>现场真相：流程上了线、表单电子化了，但决定报告能不能用、结论敢不敢发的取舍仍在研究员脑子里，没有现成字段可填。作者判断：组织卡住集中在人才与数据治理/权限两件事。</li>
+<li>试点日报由企微 AI 大圆每天自动梳理，领导不必等周会逐级问；作者称这打破选择性汇报的信息损耗。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li>验收不用盯席位数，看三件事：判断有没有被写下来、组织能不能自己造下一个工具、驻场撤走后还转不转。</li>
+<li>推进三步顺序固定：先管项目（数十个项目进表盘、数百条任务分解到天）→再沉淀知识（散在个人电脑、群聊、函件的法规文件归集进微盘与知识空间）→最后进 AI 生产（专家智能体与技能）。顺序反了——先买工具再找场景——AI 手里没知识没任务，只能表演。</li>
+<li>POC 合同边界与费用：来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li>知识管理实录：一位研究员电脑里两万多份法规文件，过去逐份读、分类、打标签、上传，两周录完；改成文件先存微盘、WorkBuddy 先读一遍把摘要写进智能表格（表既给人看也给 AI 看），三四小时完成，找资料直接问、能定位原文。</li>
+<li>历史存量：院里二十多个平台（信用代码、知识产权、食品追溯）多代并存、治理程度不一，这类活不能指望一次跑对，FDE 先定数据取用边界与人机分工。</li>
+<li>边界写进制度：生成标准文本时技术指标一律留空、必须人填；标准查新报告结论须工作人员核准后出具；引入第三方安全评估。产品侧高危操作拦下、拿不准交人确认、误删可找回、每步留痕（厂商口径）。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li>技能就是把专家判断写成作业标准：FDE 核心动作是提问——哪些规则可固定、哪些必须人定、什么结果算合格。有个技能调好几版都不对，僵局由业务专家坐到屏幕前一条条讲才打破。</li>
+<li>34 页品牌出海标准做成技能：两位研究员反复调十余版、专家把关、拿真实企业需求反复验，交付评价「非常非常有用」；报告一次性的，技能留下来换产品换国家还能跑。</li>
+<li>反馈回产品：几十位研究员提上千条意见，服务同事一条条记表发回产品群，45 位产研后方认领；TBT 所测评从 65 分升到 85 分。典型摩擦：WorkBuddy 存成果进微盘时上传按钮里没有企业微信，「这个 + 号带来了很多组织协同的消耗」，后推动接口打通。</li>
+<li>evals 体系与准确率数字：来源未披露（只有专家复核与真实需求反复验）。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li>只教方法、不做外包：培训只讲怎么拆任务、怎么写规则、怎么验结果，业务方自己动手；上午两小时讲方法拆任务，下午拿手头真活上手、当场讲给同事、管理者到场看效果，再分组带练选骨干。衡量标准：驻场不在场时组织能造出下一个技能、修好上一个。</li>
+<li>推广不摊派：试点所分享经验，其他所自愿加入，院领导不催，叫「自由恋爱」；到 9 月中旬试点所培训 110 名骨干和中高层、上传 27 个技能，别的所拿来就能用。</li>
+<li>采用阻力一：TBT 所最初想不通为什么换工具，内部测评 65 分。解法不是讲道理：进办公室待一天，上午谈到中午，再用两小时摆出一张能管项目全程的智能表格，态度当场松动。</li>
+<li>采用阻力二：员工问「经验被 AI 蒸馏之后，我是不是就被替代了」。院里解法：个人 AI 智慧资本——同一件工作留两份沉淀，一份归组织（案例模板方法），一份归个人（授权可复用的经验技能成长记录）；技能像论文署名、记调用次数（「物勒工名」）。归属评价激励拍板权在院里，腾讯只能备齐记录溯源的技术前提。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li>扩散路径：一个所跑通、别的所看着办，靠分享扩散；9 月 2 日 WorkBuddy 基座开放，个人技能变成组织资产，驻场撤了东西留院里，甚至可作商业产品给同行用。院里可在基座上搭行业标准智能体，不必自建系统（IT 负责人称自建光找地盖楼配套就耗掉大半精力）。</li>
+<li>作者自承不能照搬的前提：院主要领导挂帅并先发正式文件、400 多人机构数据已有结构化基础、试点三所起步自愿加入、产品侧能为一家拉动几十位产研跟进。</li>
+<li>续费、合同金额、扩单收入：来源未披露。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部为作者/厂商口径，未独立核验）</h2>
+<ul>
+<li>机构：400 多人、硕博过半、约五亿条数据；为全市近 2100 万件产品签发商品条码、每年核发 140 余万本登记证照、主导参与国际标准 107 项。</li>
+<li>开场活：筛查上万家对象，人工一周约一千家；5 分钟做成技能，40 分钟跑完一千多家。</li>
+<li>几个月后：人工一个月的活一天跑完；一份标准从几周变小时级；企业微信每天 83% 高频使用、在线文档 4000 多篇、大圆每周调用 4000 多次、WorkBuddy 每天上千个任务。</li>
+<li>采用：TBT 所测评 65 分→85 分；几十位研究员上千条意见、45 位产研认领；9 月中旬培训 110 名骨干中高层、上传 27 个技能；一位研究员两万多份法规文件，两周录入→三四小时。</li>
+<li>产品推广数字（与本项目无关、勿混引）：WorkBuddy 进入 50 多个行业、一半中国 500 强、日活超 1000 万、累计 90 亿次任务；FDE 精英班首期 280 名学员来自 105 家企业覆盖 15 个行业。</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>进场先读文件</strong>：客户发没发文、谁拍板、试点从哪、出问题归谁、安全谁签——没定就进场，FDE 大半时间在替客户做组织工作。</li>
+<li><strong>第一件活当场验真</strong>：规则清楚、重复量大、结果好验收；一次当场跑通胜过三十页需求调研。</li>
+<li><strong>顺序不能反</strong>：先管项目、再沉淀知识、最后进 AI 生产；先买工具再找场景，AI 只能表演。</li>
+<li><strong>只教方法不做外包</strong>：验收看驻场撤走后组织能不能自己造下一个技能，而不是开了多少席位。</li>
+<li><strong>经验归属先谈清</strong>：员工怕被蒸馏替代时，智慧资本双份沉淀与技能署名是组织侧的解法，FDE 备齐记录溯源即可，拍板权在客户。</li>
+<li><strong>摩擦送回产品</strong>：上千条意见逐条记表、后方认领、现场复验——FDE 双向价值的具体形态。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，A 级。</strong> 理由：国内少见的具名客户、几个月全程、困难与解法一一对应的原厂 FDE 实录——说不出需求、判断在脑子里、65 分测评、怕被替代，四处困难都有现场解法，且作者自承不能照搬的四个前提（领导挂帅先发文、数据有结构化基础、自愿加入、产品侧几十位产研跟进）。短板：作者是厂商研究院观察自家产品，效果数字全为厂商口径，费用、准确率、续费未披露，文末带产品与认证推广。按组织落地方法读，别按 83% 高频使用当独立证据引用。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>作者（原文短引）</strong>："产品交出去的是能力，组织要接住的是责任。"</p>
+<p><strong>作者（原文短引）</strong>："一次当场跑通，胜过三十页需求调研。"</p>
+<p><strong>作者（原文短引）</strong>："驻场的人不在场时，组织能不能自己造出下一个技能、修好上一个技能。"</p>
+</blockquote>
+<p><em>摘录说明：以上为短引；完整原文见 https://dujian.net/content/46c1dcf4a0 。全部数字为作者/厂商口径，未独立核验。</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 79 · A 级，国内榜第 4）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>21/30</td>
+<td>腾讯研究院具名作者现场观察、客户具名、素材来源明示；但观察自家产品、文末带推广，数字全为厂商口径</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>22/25</td>
+<td>7 环节覆盖 6 环半：选场景三标准、摸现场读文件、定方案三步顺序、数据集成、开发交付、上线采用均实；仅扩单收入空白</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>18/20</td>
+<td>说不出需求、判断在脑子、65 分测评、怕被替代、存量平台多代并存，困难解法一一对应</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>8/15</td>
+<td>数字具体带场景（5 分钟/40 分钟、65→85 分、110 人 27 技能）；但全为厂商口径、无第三方复核、无费用准确率</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>10/10</td>
+<td>读文件、当场验真、三步顺序、只教方法、智慧资本署名，均可直接照做</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ● ②摸现场 ● ③定方案 ● ④数据与集成 ● ⑤开发交付 ● ⑥上线采用 ● ⑦迭代扩单 ◐</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 2026-12-14 王鹏（腾讯研究院）原文；引文均为短引并注明出处。原文未写的内容已标明未披露，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
