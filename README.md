@@ -43,6 +43,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-024](cases/FDE-024-camunda-legacy-migration.md) | 复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时 | Camunda 官方博客，FDE 负责人自述 | 企业流程现代化 | 68 · B |
 | [FDE-025](cases/FDE-025-carbon-arc-data-pipeline-factory.md) | 数据管道工厂，生成压到 2.5 小时，瓶颈转到人评审 | AWS 博客，Carbon Arc 合著自述 | 数据基础设施 | 75 · A |
 | [FDE-026](cases/FDE-026-workbuddy-shenzhen-standards-institute.md) | WorkBuddy × 深圳市标准技术研究院：先发文、再验真，把专家判断装进系统 | 腾讯研究院王鹏，现场观察实录 | 标准/检测认证 | 79 · A |
+| [FDE-027](cases/FDE-027-elevenlabs-motorway-voice-agent.md) | ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线 | ElevenLabs 官方客户案例 | 二手车电商 / 客户支持 | 62 · B |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
