@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-12-16（新增 FDE-027 ElevenLabs × Motorway 语音客服 Hattie，62 分 · B 级，海外榜第 10；海外榜扩到 10 案，台账共 27 案，下一编号 FDE-028。厂商官方客户案例、数字全为厂商口径，最高 30% 为上限口径；价值在小试点、转人工带上下文与赋能+架构两件活）
+最近更新：2026-12-18（新增 FDE-028 TecAce 驻场一个月全员用起 Claude，70 分 · A 级，海外榜第 7，FDE-007/024/023/027 顺延第 8–11；海外榜扩到 11 案，台账共 28 案，下一编号 FDE-029。厂商驻场实录、客户未具名、数字全为自报；价值在培训产出制、连接器权限继承与只读集成诊断）
 
 ---
 
@@ -96,7 +96,21 @@
 
 总评：微软 Frontier Company 首个有名有姓的受监管金融业生产案例，按 A 级下限读，别按战绩引用。F1 口径以新闻稿脚注为准（7 个代表性真实匿名历史工作簿受控测试）；COO 的「不会让 AI 自己去做 1 亿美元的支付」是受监管行业上 AI 的划线句。
 
-### 第 7 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
+### 第 7 名 · [FDE-028 TecAce：驻场一个月，让全员在原系统上用起 Claude](cases/FDE-028-tecace-claude-adoption-one-month.md) — 70 分 · A 级
+分类：项目型 ｜ 消费品电商 / 运营 ｜ 合作伙伴 FDE 驻场 + 培训赋能 ｜ 强项环节 ⑥上线采用 ④数据与集成
+原文：https://medium.com/@juwhalee/how-tecace-fdes-got-every-employee-working-with-claude-in-one-month-d499fc7b44df
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 20/30 | 厂商 FDE 团队一手驻场实录、作者具名；客户未具名，成功宣传，数字全为自报 |
+| 流程完整度 | 19/25 | 摸现场、集成、开发、采用、迭代计划均有实据；ROI 与 POC 验收空白 |
+| 困难与解法密度 | 15/20 | 连接断裂、多账号搬运、权限与对账、并发误判均有解法；无失败展开 |
+| 数字可核验性 | 7/15 | 5–10 分钟→1 分钟内、三天诊断具体；样本量与成本全缺 |
+| 可迁移性 | 9/10 | 培训产出制、权限继承、只读诊断、首流程选型可直接照做 |
+
+总评：按采用打法读，别按效果证据读。培训终点是每人亲手建自己的 Skill，连接器只继承员工原有权限，只读权限三天定位对账与并发问题。
+
+### 第 8 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
 分类：推广型 ｜ 银行（金融服务）｜ 厂商协助的大规模内部推广 ｜ 强项环节 ⑥上线采用 ③定方案
 原文：https://openai.com/index/bbva-collaboration-expansion/
 
@@ -110,7 +124,7 @@
 
 总评：当推广骨架读，别当复盘读。120000 人是扩展中目标不是已完成战绩；cases.md 的 83% 周活跃、2 万多个定制助手原文没有，以原文的 80% 以上日活与数千个定制 GPT 为准。
 
-### 第 8 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
+### 第 9 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
 分类：项目型 ｜ 企业流程现代化（客户行业未披露）｜ 厂商 FDE 驻场 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/
 
@@ -124,7 +138,7 @@
 
 总评：当摸现场方法读，别当战绩读。48 小时只覆盖设计与构建段，不是 9–12 个月全程的等价替换；快 77% 与工作量约少 35 倍为厂商自报口径。
 
-### 第 9 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
+### 第 10 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
 分类：项目型 ｜ 建筑 / 室内装修 ｜ 创业团队交付 ｜ 强项环节 ⑦迭代扩单 ⑤开发交付
 原文：https://rajesh.medampudi.com/blog/first-fde-deployment-zero-reuse/
 
@@ -138,7 +152,7 @@
 
 总评：交付成功与模式成立是两回事。客户每天在用，但 68 个自定义 doctype 运行时复用 0 个；与 FDE-002 对照读，一正一反。按 B 级观察读，别按完整全流程引用。
 
-### 第 10 名 · [FDE-027 ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线](cases/FDE-027-elevenlabs-motorway-voice-agent.md) — 62 分 · B 级
+### 第 11 名 · [FDE-027 ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线](cases/FDE-027-elevenlabs-motorway-voice-agent.md) — 62 分 · B 级
 分类：项目型 ｜ 二手车电商 / 客户支持 ｜ 平台原厂 FDE + 技术赋能 ｜ 强项环节 ③定方案 ④数据与集成 ⑦迭代扩单
 原文：https://elevenlabs.io/blog/motorway
 

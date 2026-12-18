@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-028｜TecAce：驻场一个月，让全员在原系统上用起 Claude — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：消费品电商 / 运营</li><li>模式：合作伙伴 FDE 驻场 + 培训赋能</li><li>强项环节：⑥上线采用 ④数据与集成 ②摸现场</li></ul>
+    <h1>FDE-028｜TecAce：驻场一个月，让全员在原系统上用起 Claude</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>70</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">海外榜第 7</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：Luke Lee（TecAce）《How TecAce FDEs Got Every Employee Working with Claude in One Month》，Medium 2026-12-17 发布（UTC 18:01）。原文：https://medium.com/@juwhalee/how-tecace-fdes-got-every-employee-working-with-claude-in-one-month-d499fc7b44df ；TecAce 官网同文：https://www.tecace.com/post/how-tecace-fdes-got-every-employee-working-with-claude-in-one-month</li>
+<li><strong>可信度</strong>：厂商 FDE 团队一手驻场实录（多月项目的首月记录；客户为未具名的美国消费品公司）。全部效果数字为厂商自报，未独立核验；属成功案例宣传，无失败、成本与合同金额披露。</li>
+<li><strong>类型</strong>：项目型——合作伙伴 FDE 驻场陪跑，采用与集成并行推进</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：消费品电商 / 运营 ｜ 模式：合作伙伴 FDE 驻场 + 培训赋能 ｜ 强项环节：⑥上线采用 ④数据与集成 ②摸现场 ｜ 榜单评分：70 · A（海外榜第 7），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>一家美国消费品公司线上与伙伴渠道业务横跨电商、ERP、客服与办公平台，团队精干、系统不少但彼此不通，员工靠人肉在屏幕与账号之间搬运工作。TecAce 的 FDE 第 2 天起驻场：先逐部门跟岗看真实工作，前两周集体培训、之后逐人用本人工作一对一陪练，培训终点是每人亲手为自己岗位建一个 Skill；同时在既有账号与权限之上接 Claude Team，自建三个 MCP 连接器（多邮箱、多网盘、多店铺），连接器以员工本人身份登录、只继承其原有权限，店铺变更须预览批准并留审计日志。首个自动化流程选物流发货单（高频、高疲劳、规则清楚）：Chrome 侧栏工具 Shipment Helper 拉电商与 ERP 订单、填承运商表单、存运单号、起草取件请求，协调员仍填重量尺寸并做最终提交；厂商报真实订单处理时间从每单 5–10 分钟降到 1 分钟以内（降幅超 90%，自报未核验）。首月末厂商称每个席位都在日常使用、问卷受访者人人表示至少一项常规工作方式已改变。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li>客户的问题不是买哪个 AI，而是如何让每个部门在不换底层系统的前提下，把 AI 用进每天已在做的工作。</li>
+<li>首个自动化流程的选型标准写得很直白：高频、高疲劳、规则清楚——物流发货单中选。客服侧先修内容再加自动化：把长期躺在草稿的帮助中心内容发布出来供聊天机器人引用，同周即在真实对话中被引用。</li>
+<li>ROI 与成本算账：来源未披露（只给了时间结果与问卷）。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li>动手前先逐部门跟岗，看工作实际怎么做。摸到的共性病灶：系统很多、连接很少，人成了系统之间的连接件——店铺按渠道拆开逐个查、多账号来回切换找一封邮件或一个文件、一张发货单要在电商平台、ERP、承运商网站与运营工作区重复录入后才发邮件给物流伙伴；系统间集成逻辑内部看不清，核对数据一致性很慢；小客服团队主要靠邮件处理咨询。</li>
+<li>诊断结论：表面是不同不便，根源是系统间连接断裂——所以不加新工具，先把 Claude 接到已有系统上。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li>首月验收口径：不看建了多少工具，看人是否在日常工作中持续使用、首个自动化任务实际还回多少时间；证据为 Claude 管理后台分析、真实订单发货处理时长、首月员工问卷。</li>
+<li>POC 边界与合同验收标准：来源未披露。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li>在既有账号与权限之上接入：现场逐人开 Claude Team 账号、连接器与权限；内置连接器不够用处自建三个 MCP 连接器——多邮箱（一次搜全部收件箱、起草并发送）、多网盘（一次搜全部网盘，分享与删除默认封禁）、多店铺（一次查全部店铺，跑在客户自有云）。</li>
+<li>安全做进连接器而非写进政策文件：每个连接器以员工本人身份登录、只继承其原有权限；店铺变更须预览批准，每次变更按执行人记审计日志。</li>
+<li>只读权限足够做集成诊断：三天内逐段审查集成逻辑，定位并记录跨财务系统的对账问题，帮干系人排改进优先级；大量 ERP API 调用被拒，根因不是许可证不足而是并发设置，改配置即可、无需增购。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li>交付物清单：三个自建 MCP 连接器、Shipment Helper（Chrome 侧栏）、发票提取器（共享盘多年承运商发票 PDF 一次汇总成 Excel）、客服两个全组织 Skill（queue-summary 汇总升级工单的诉求/历史/耗时/下一步；promo-code-check 交叉核对使用记录只挑未用优惠码并在发放前验证）、管理报告定时任务起草、高管审阅发送。</li>
+<li>人机分界划得明确：发货协调员仍填重量尺寸、做最终提交；AI 替代的是无须判断的重复劳动，不是岗位。</li>
+<li>evals、准确率与调优过程：来源未披露。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li>顺序是本案最硬的一课：前两周集体培训（提示词、Projects、Skills、Memory），之后逐人一对一、用本人真实工作当教材陪练；培训终点不是出勤，而是每位参训员工亲手为自己岗位建一个 Skill。作者判断：先自动化自己的一块工作，AI 就从「加在工作之上的东西」变成「工作本身的做法」。</li>
+<li>首月结果（厂商自报）：从客服到管理层每个席位日常使用；月中起单次请求交给 Claude 处理的工作范围明显扩大；问卷受访者人人表示至少一项常规任务的做法已改变，多数人称已在每周省时。样本量与回收率未披露。</li>
+<li>组织阻力与不用者处理：来源未披露。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li>下一阶段计划：逐工具量省时、与首月基线对比，再扩大 Claude 直接处理范围——客服开电商模式并立「要问、别猜」规则、每次升级附摘要、数据同步稳定后加只读订单查询；集成侧调 ERP 并发、支持对账改进；营销侧做内容 Skill、广告平台连接器与自动活动报告。</li>
+<li>已发生的续费/扩单与金额：来源未披露（本篇为多月项目首月记录）。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部为厂商自报，未独立核验）</h2>
+<ul>
+<li>发货单处理：每单 5–10 分钟 → 1 分钟以内，降幅超 90%（称在真实订单上测量；样本量未披露）。</li>
+<li>节奏：第 2 天驻场、前两周集体培训、之后逐人陪练；集成诊断三天内定位对账问题。</li>
+<li>采用：首月每个席位日常使用；问卷受访者 100% 表示至少一项常规工作方式改变（样本量未披露）。</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>培训终点是产出不是出勤</strong>：每人亲手建一个自己岗位的 Skill，采用从「自动化自己的活」开始。</li>
+<li><strong>权限继承而非另开后门</strong>：连接器以员工身份登录、只继承原有权限，变更预览批准+审计日志——安全做进工具里。</li>
+<li><strong>只读先行做诊断</strong>：不用写权限也能三天定位对账与并发问题，还省下一次无谓增购。</li>
+<li><strong>首个流程选高频高疲劳规则清</strong>，人机分界写明（人填重量尺寸、做最终提交），验收看持续使用与还回的时间，不看工具数。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学，A 级下限。</strong> 理由：近 48 小时内罕见的驻场首月全记录，摸现场病灶、培训顺序、权限设计、首个流程选型与人机分界都具体可照做，尤其「每人建自己的 Skill」与「连接器继承权限」是采用与集成两环的硬动作。短板：客户未具名、厂商成功宣传、无失败与成本、问卷样本量未披露、evals 空白。按采用打法读，别按效果证据读。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>原文要点（归纳）</strong>：动手前先逐部门跟岗；系统很多但连接很少，员工靠人肉在屏幕与账号之间搬运——根源是系统间连接断裂，所以不加新工具，先把 Claude 接到已有系统。</p>
+<p><strong>原文要点（归纳）</strong>：培训的终点不是出勤，而是产出——每位参训员工都为自己岗位建了一个 Skill。</p>
+<p><strong>原文要点（归纳）</strong>：每个连接器以员工本人身份登录，只继承其原有权限；店铺变更须预览批准，每次变更按执行人记入审计日志。</p>
+</blockquote>
+<p><em>摘录说明：以上为要点归纳；完整原文见 https://medium.com/@juwhalee/how-tecace-fdes-got-every-employee-working-with-claude-in-one-month-d499fc7b44df 。全部数字为厂商自报，未独立核验。</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 70 · A 级，海外榜第 7）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>20/30</td>
+<td>厂商 FDE 团队一手驻场实录、作者具名；客户未具名，成功案例宣传，数字全为自报</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>19/25</td>
+<td>摸现场、集成、开发、采用、迭代计划均有实据；选场景 ROI 与 POC 验收空白</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>15/20</td>
+<td>连接断裂、多账号搬运、权限与对账、并发误判均有对应解法；无失败展开</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>7/15</td>
+<td>5–10 分钟→1 分钟内、三天诊断具体；样本量、问卷回收率、成本全缺</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>9/10</td>
+<td>培训产出制、权限继承、只读诊断、首流程选型均可直接照做</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ◐ ②摸现场 ● ③定方案 ◐ ④数据与集成 ● ⑤开发交付 ● ⑥上线采用 ● ⑦迭代扩单 ◐</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 2026-12-17 TecAce 驻场实录；引文均为短引与要点归纳并注明出处。原文未写的内容已标明未披露，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
