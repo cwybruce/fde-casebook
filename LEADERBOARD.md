@@ -6,7 +6,7 @@
 
 **网页版（全部内容站内可读，原文核心段落已摘录进各案例页）**：https://cwybruce.github.io/fde-casebook/
 
-最近更新：2026-12-19（新增 FDE-029 WPS 365「驻场家教」多客户拼图，63 分 · B 级，国内榜第 17，FDE-003 顺延第 18；国内榜扩到 18 案，台账共 29 案，下一编号 FDE-030。媒体报道+厂商受访口径、数字全无口径未核验；价值在问题清单蒸馏专家、场景全图与先统一数据口径）
+最近更新：2026-12-24（新增 FDE-030 Ivan Kyuchukov 受监管健康科技 SaaS AI enablement 全程复盘，84 分 · A 级，海外榜第 2，原第 2–11 名顺延；海外榜扩到 12 案，台账共 30 案，下一编号 FDE-031。一手从业者自述、客户未具名、数字全为自报未核验；价值在先审计实际接线、先度量后扩围、合规边界与失败项如实报告）
 
 ---
 
@@ -26,7 +26,21 @@
 
 总评：目前公开材料里 FDE 项目复盘的天花板。这个库的主榜第 1 名短期内很难被超过。
 
-### 第 2 名 · [FDE-016 Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) — 81 分 · A 级
+### 第 2 名 · [FDE-030 Ivan Kyuchukov：受监管健康科技 SaaS 的 AI enablement 全程复盘](cases/FDE-030-ivan-kyuchukov-health-tech-ai-enablement.md) — 84 分 · A 级
+分类：项目型 ｜ 健康科技 SaaS ｜ 远程 FDE / AI Enablement ｜ 强项环节 ②摸现场 ④数据与集成 ⑤开发交付 ⑥上线采用
+原文：https://ivankyu.com/work/health-tech-ai-enablement/
+
+| 维度 | 分数 | 评价 |
+|---|---|---|
+| 来源可信度 | 24/30 | 作者具名一手复盘且写失败项；客户未具名，数字全为自报 |
+| 流程完整度 | 21/25 | 审计、遥测、集成、开发、采用均有实据；ROI、POC 边界与扩单空白 |
+| 困难与解法密度 | 19/20 | 假 RAG、凭据入仓、token 静默过期、工作流覆盖、规则与文档不一致均有解法 |
+| 数字可核验性 | 10/15 | 计数与口径具体，模拟成本已明示；无第三方核验与收入数据 |
+| 可迁移性 | 10/10 | 先度量后扩围、合规三件套、失败入报告均可直接照做 |
+
+总评：海外榜少见的全链条一手复盘。先核对工具实际接线，再建遥测与合规边界，最后扩 Agent 与采用；插件市场未被采用、QA 未跑赢基线也如实报告。分诊成本 -48% 是模拟测试，不是线上战绩。
+
+### 第 3 名 · [FDE-016 Pragmatic Engineer：FDE 到底是什么，为什么 2026 年还在抢人](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) — 81 分 · A 级
 分类：框架型 ｜ 通用 ｜ 大厂 FDE 团队驻场 ｜ 强项环节 ③定方案 ⑤开发交付
 原文：https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers
 
@@ -40,7 +54,7 @@
 
 总评：海外 FDE 角色定义最全的一篇，面试前一晚通读的首选。按“定义 + 三段式 + 四原则 + 边界”用，别按“需求涨了 4 倍、年包 28 万刀”引用；正文主体是 2025 年 8 月的，以 2026 年 11 月补的 4 条更新为准。
 
-### 第 3 名 · [FDE-008 摩根士丹利：先建考题，再谈上线](cases/FDE-008-morgan-stanley-eval-first.md) — 77 分 · A 级
+### 第 4 名 · [FDE-008 摩根士丹利：先建考题，再谈上线](cases/FDE-008-morgan-stanley-eval-first.md) — 77 分 · A 级
 分类：方法型 ｜ 银行 / 金融服务（财富管理）｜ 客户方 AI 团队 + OpenAI 联合调优 ｜ 强项环节 ⑤开发交付 ③定方案
 原文：https://openai.com/index/morgan-stanley/
 
@@ -54,7 +68,7 @@
 
 总评：本批方法论最硬的一张，和 FDE-002 的 Eval 先行形成一线一证。A 级给的是方法密度，不是完整度——原文只有约一页，筛查摘要里的每日回归拦截原文没有，已剔除。
 
-### 第 4 名 · [FDE-006 约翰迪尔：用 AI 客户成功模型卖精准农业](cases/FDE-006-john-deere-ai-customer-success.md) — 76 分 · A 级
+### 第 5 名 · [FDE-006 约翰迪尔：用 AI 客户成功模型卖精准农业](cases/FDE-006-john-deere-ai-customer-success.md) — 76 分 · A 级
 分类：项目型 ｜ 农业（精准农业 / 农机）｜ 大厂客户成功模型 ｜ 强项环节 ⑥上线采用 ⑤开发交付
 原文：https://openai.com/index/john-deere-justin-rose/
 
@@ -68,7 +82,7 @@
 
 总评：按访谈读，别按复盘读。价值在订阅定价与全旅程客户成功设计；70% 是上限口径，1000:1 是愿景，筛查摘要里的农户互动提升 6 倍原文没有，已剔除。
 
-### 第 5 名 · [FDE-025 Carbon Arc：数据管道工厂，生成压到 2.5 小时，瓶颈转到人评审](cases/FDE-025-carbon-arc-data-pipeline-factory.md) — 75 分 · A 级
+### 第 6 名 · [FDE-025 Carbon Arc：数据管道工厂，生成压到 2.5 小时，瓶颈转到人评审](cases/FDE-025-carbon-arc-data-pipeline-factory.md) — 75 分 · A 级
 分类：方法型 ｜ 数据基础设施 ｜ 平台侧交付自动化（非驻场）｜ 强项环节 ④数据与集成 ⑤开发交付
 原文：https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/
 
@@ -82,7 +96,7 @@
 
 总评：当交付工程化方法读，别按标题读。2.5 小时只是代码生成段，端到端中位 36 天；生成变快后瓶颈转到人评审，是本案最值钱的一句。
 
-### 第 6 名 · [FDE-015 北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天](cases/FDE-015-northern-trust-microsoft-onboarding.md) — 72 分 · A 级
+### 第 7 名 · [FDE-015 北方信托 × 微软：开户智能体，数据准备 2.5 周压到 3 天](cases/FDE-015-northern-trust-microsoft-onboarding.md) — 72 分 · A 级
 分类：项目型 ｜ 金融（资产托管 / 资产服务）｜ 大厂 FDE 团队驻场 ｜ 强项环节 ⑤开发交付 ④数据与集成
 原文：https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/
 
@@ -96,7 +110,7 @@
 
 总评：微软 Frontier Company 首个有名有姓的受监管金融业生产案例，按 A 级下限读，别按战绩引用。F1 口径以新闻稿脚注为准（7 个代表性真实匿名历史工作簿受控测试）；COO 的「不会让 AI 自己去做 1 亿美元的支付」是受监管行业上 AI 的划线句。
 
-### 第 7 名 · [FDE-028 TecAce：驻场一个月，让全员在原系统上用起 Claude](cases/FDE-028-tecace-claude-adoption-one-month.md) — 70 分 · A 级
+### 第 8 名 · [FDE-028 TecAce：驻场一个月，让全员在原系统上用起 Claude](cases/FDE-028-tecace-claude-adoption-one-month.md) — 70 分 · A 级
 分类：项目型 ｜ 消费品电商 / 运营 ｜ 合作伙伴 FDE 驻场 + 培训赋能 ｜ 强项环节 ⑥上线采用 ④数据与集成
 原文：https://medium.com/@juwhalee/how-tecace-fdes-got-every-employee-working-with-claude-in-one-month-d499fc7b44df
 
@@ -110,7 +124,7 @@
 
 总评：按采用打法读，别按效果证据读。培训终点是每人亲手建自己的 Skill，连接器只继承员工原有权限，只读权限三天定位对账与并发问题。
 
-### 第 8 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
+### 第 9 名 · [FDE-007 BBVA：3300 到 120000，高度监管银行的 ChatGPT 推广](cases/FDE-007-bbva-chatgpt-enterprise-rollout.md) — 69 分 · B 级
 分类：推广型 ｜ 银行（金融服务）｜ 厂商协助的大规模内部推广 ｜ 强项环节 ⑥上线采用 ③定方案
 原文：https://openai.com/index/bbva-collaboration-expansion/
 
@@ -124,7 +138,7 @@
 
 总评：当推广骨架读，别当复盘读。120000 人是扩展中目标不是已完成战绩；cases.md 的 83% 周活跃、2 万多个定制助手原文没有，以原文的 80% 以上日活与数千个定制 GPT 为准。
 
-### 第 9 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
+### 第 10 名 · [FDE-024 Camunda：复杂遗留流程迁移，设计与构建 1,100 多小时压到约 48 小时](cases/FDE-024-camunda-legacy-migration.md) — 68 分 · B 级
 分类：项目型 ｜ 企业流程现代化（客户行业未披露）｜ 厂商 FDE 驻场 ｜ 强项环节 ②摸现场 ⑤开发交付
 原文：https://camunda.com/blog/2026/12/the-orchestrators-inside-the-build-with-shay-matasaro/
 
@@ -138,7 +152,7 @@
 
 总评：当摸现场方法读，别当战绩读。48 小时只覆盖设计与构建段，不是 9–12 个月全程的等价替换；快 77% 与工作量约少 35 倍为厂商自报口径。
 
-### 第 10 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
+### 第 11 名 · [FDE-023 Rajesh Medampudi：第一个驻场交付上线了，平台复用率却是 0%](cases/FDE-023-rajesh-medampudi-zero-reuse.md) — 64 分 · B 级
 分类：项目型 ｜ 建筑 / 室内装修 ｜ 创业团队交付 ｜ 强项环节 ⑦迭代扩单 ⑤开发交付
 原文：https://rajesh.medampudi.com/blog/first-fde-deployment-zero-reuse/
 
@@ -152,7 +166,7 @@
 
 总评：交付成功与模式成立是两回事。客户每天在用，但 68 个自定义 doctype 运行时复用 0 个；与 FDE-002 对照读，一正一反。按 B 级观察读，别按完整全流程引用。
 
-### 第 11 名 · [FDE-027 ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线](cases/FDE-027-elevenlabs-motorway-voice-agent.md) — 62 分 · B 级
+### 第 12 名 · [FDE-027 ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线](cases/FDE-027-elevenlabs-motorway-voice-agent.md) — 62 分 · B 级
 分类：项目型 ｜ 二手车电商 / 客户支持 ｜ 平台原厂 FDE + 技术赋能 ｜ 强项环节 ③定方案 ④数据与集成 ⑦迭代扩单
 原文：https://elevenlabs.io/blog/motorway
 
@@ -434,6 +448,7 @@
 |---|---|---|---|---|
 | Colin Jarvis | OpenAI FDE 负责人 | FDE 官方定义与旗舰项目复盘的源头，目前信息密度最高的官方声音 | S | [FDE-002](cases/FDE-002-openai-deployment-gap.md) |
 | Gergely Orosz | The Pragmatic Engineer 主笔 | FDE 角色定义最全的长文作者，信源为 OpenAI 与 Ramp 两位 FDE 负责人 + Palantir 7 年 FDE 具名访谈 | A | [FDE-016](cases/FDE-016-pragmatic-engineer-fde-deepdive.md) |
+| Ivan Kyuchukov | AI Enablement Engineer / Forward Deployed Engineer | 受监管健康科技 SaaS 全链条复盘，审计、遥测、合规、客服 Agent 与失败项都写透 | B | [FDE-030](cases/FDE-030-ivan-kyuchukov-health-tech-ai-enablement.md) |
 
 ### 国内
 

@@ -46,6 +46,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-027](cases/FDE-027-elevenlabs-motorway-voice-agent.md) | ElevenLabs × Motorway：语音客服 Hattie，小试点后不到五周上线 | ElevenLabs 官方客户案例 | 二手车电商 / 客户支持 | 62 · B |
 | [FDE-028](cases/FDE-028-tecace-claude-adoption-one-month.md) | TecAce：驻场一个月，让全员在原系统上用起 Claude | TecAce FDE 团队驻场实录 | 消费品电商 / 运营 | 70 · A |
 | [FDE-029](cases/FDE-029-wps365-resident-coach.md) | WPS 365「驻场家教」：通威六千题、树可蒸馏采购专家、合肥良率秒级报告 | 字母榜媒体报道 | 能源 / 电商家居 / 半导体 | 63 · B |
+| [FDE-030](cases/FDE-030-ivan-kyuchukov-health-tech-ai-enablement.md) | 受监管健康科技 SaaS 的 AI enablement 全程复盘 | Ivan Kyuchukov，一手从业者自述 | 健康科技 SaaS | 84 · A |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |
