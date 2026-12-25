@@ -47,6 +47,7 @@ FDE 是 2025 年以来科技行业增长最快的岗位之一：OpenAI、Anthrop
 | [FDE-028](cases/FDE-028-tecace-claude-adoption-one-month.md) | TecAce：驻场一个月，让全员在原系统上用起 Claude | TecAce FDE 团队驻场实录 | 消费品电商 / 运营 | 70 · A |
 | [FDE-029](cases/FDE-029-wps365-resident-coach.md) | WPS 365「驻场家教」：通威六千题、树可蒸馏采购专家、合肥良率秒级报告 | 字母榜媒体报道 | 能源 / 电商家居 / 半导体 | 63 · B |
 | [FDE-030](cases/FDE-030-ivan-kyuchukov-health-tech-ai-enablement.md) | 受监管健康科技 SaaS 的 AI enablement 全程复盘 | Ivan Kyuchukov，一手从业者自述 | 健康科技 SaaS | 84 · A |
+| [FDE-031](cases/FDE-031-ghazi-khan-ask-tv-ai-analyst.md) | B2B 赢单/丢单分析平台 AI 助手，demo 级原型六个月推上生产 | Ghazi Khan，一手从业者自述 | B2B 销售分析 SaaS | 75 · A |
 
 **推广型**
 | 编号 | 标题 | 来源 | 行业 | 评分 |

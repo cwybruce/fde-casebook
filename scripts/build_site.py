@@ -49,6 +49,7 @@ CASE_STEMS = [
     "FDE-028-tecace-claude-adoption-one-month",
     "FDE-029-wps365-resident-coach",
     "FDE-030-ivan-kyuchukov-health-tech-ai-enablement",
+    "FDE-031-ghazi-khan-ask-tv-ai-analyst",
 ]
 
 CSS = """

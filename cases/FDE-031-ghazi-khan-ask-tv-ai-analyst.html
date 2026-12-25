@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>FDE-031｜Ghazi Khan：B2B 赢单/丢单分析平台 AI 助手，demo 级原型六个月推上生产 — FDE Casebook</title>
+<style>
+:root{
+  --paper:#f7f4ee;--surface:#fffdfa;--surface-muted:#f0ebe2;--ink:#202522;--sub:#66675f;
+  --line:#ded8cc;--line-strong:#c7bfb1;--accent:#954b25;--accent-bright:#dda77d;--green:#2f6656;
+  --grade-s:#98711c;--grade-a:#954b25;--grade-b:#526b7b;--night:#19211f;--night-sub:#b9c1ba;
+  --font-sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-serif:Georgia,"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --text-xs:12px;--text-sm:14px;--text-base:16.5px;--text-h3:19px;--text-h2:26px;--text-h1:42px;
+  --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;
+  --radius-sm:5px;--radius:9px;--shadow:0 8px 24px rgba(34,39,32,.045);--measure:880px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:var(--text-base);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(var(--measure),calc(100% - 48px));margin-inline:auto}
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px;border-bottom:1px solid var(--line);font-size:var(--text-sm)}
+.brand{color:var(--ink);font-family:var(--font-serif);font-size:18px;font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.navlinks a{display:inline-flex;align-items:center;min-height:40px;padding:4px 10px;color:var(--sub);text-decoration:none;border-radius:var(--radius-sm)}
+.navlinks a:hover{color:var(--accent);background:var(--surface-muted)}
+.page-hero{background:var(--night);color:#f6f2e9;border-bottom:3px solid var(--accent)}
+.page-hero .wrap{padding-block:52px 46px}
+.eyebrow{margin:0 0 18px;color:var(--accent-bright);font-size:var(--text-xs);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.page-hero h1{max-width:780px;margin:0;font-family:var(--font-serif);font-size:clamp(32px,5vw,var(--text-h1));font-weight:700;line-height:1.28;letter-spacing:-.035em}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px;padding:0;list-style:none}
+.case-meta li{padding:3px 10px;border:1px solid #46504a;border-radius:var(--radius-sm);color:#d5dbd4;font-size:var(--text-xs);line-height:1.7}
+.score-band{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid #3a433e}
+.total-score{display:flex;align-items:baseline;gap:7px;font-variant-numeric:tabular-nums;line-height:1}
+.total-score strong{font-family:var(--font-serif);font-size:52px;font-weight:400;letter-spacing:-.04em}
+.total-score span{color:var(--night-sub);font-size:var(--text-sm)}
+.grade{display:inline-flex;align-items:center;justify-content:center;min-height:28px;padding:2px 10px;border:1px solid currentColor;border-radius:var(--radius-sm);font-size:var(--text-sm);font-weight:700;line-height:1.2;white-space:nowrap}
+.grade-s{color:#e0bc69}.grade-a{color:var(--accent-bright)}.grade-b{color:#a8bfce}
+.rank{color:var(--night-sub);font-size:var(--text-sm)}
+.origin{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:auto;padding:8px 18px;background:var(--accent-bright);border:1px solid var(--accent-bright);border-radius:var(--radius-sm);color:var(--night)!important;font-size:var(--text-sm);font-weight:700;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.origin:hover{background:#edbd97;transform:translateY(-1px)}
+.article-body{padding-block:36px 64px}
+.content-section{margin:0 0 24px;padding:30px 34px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow-wrap:anywhere}
+.content-section.intro{padding-top:26px}
+.content-section h2{margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line);font-family:var(--font-serif);font-size:var(--text-h2);line-height:1.4;letter-spacing:-.025em}
+.content-section h3{margin:28px 0 10px;font-size:var(--text-h3);line-height:1.55;letter-spacing:-.015em}
+.content-section p{margin:0 0 17px}
+.content-section p:last-child{margin-bottom:0}
+.content-section ul,.content-section ol{margin:0 0 18px;padding-left:1.5em}
+.content-section li{margin:7px 0}
+.content-section a{overflow-wrap:anywhere}
+.source-meta{margin:0!important;padding:0!important;list-style:none;color:var(--sub);font-size:var(--text-sm)}
+.source-meta li{padding:9px 0;margin:0;border-bottom:1px solid var(--line)}
+.source-meta li:last-child{border-bottom:0}
+.summary-section{border-top:3px solid var(--green)}
+.summary-section p:last-child{font-family:var(--font-serif);font-size:20px;line-height:1.75}
+.stage-section{background:#f2f3ed;border-color:#d5ddd2}
+.verdict-section{border-left:3px solid var(--accent)}
+.verdict-section p:last-child{font-size:18px}
+.excerpt-section{scroll-margin-top:24px}
+blockquote{margin:22px 0;padding:20px 24px;background:var(--surface-muted);border-left:3px solid var(--accent);color:var(--ink)}
+blockquote p{font-family:var(--font-serif);line-height:1.85}
+.content-section em{color:var(--sub);font-size:var(--text-sm)}
+.table-scroll{width:100%;margin:20px 0;overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-sm)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--text-sm);line-height:1.7;font-variant-numeric:tabular-nums}
+.score-table{min-width:660px}
+th,td{min-width:96px;padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--surface-muted);color:#484d47;font-size:var(--text-xs);font-weight:700;letter-spacing:.04em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:nth-child(2){white-space:nowrap}
+.score-section{padding:0;overflow:hidden;border-top:3px solid var(--green)}
+.score-section>h2{margin:0;padding:26px 34px 20px;background:#eef1e9;border-bottom:1px solid #d5ddd2}
+.score-section>.table-scroll{margin:0;border:0;border-radius:0}
+.score-section td:first-child{font-weight:700;white-space:nowrap}
+.score-section td:nth-child(2){color:var(--green);font-weight:700}
+.coverage-note{margin:0!important;padding:24px 34px;background:#f8f8f2;border-top:1px solid #d5ddd2}
+.coverage-note strong{color:var(--green);font-size:var(--text-sm);letter-spacing:.05em}
+hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+footer{border-top:1px solid var(--line);color:var(--sub);font-size:var(--text-xs)}
+footer .wrap{padding-block:24px 40px}
+footer p{margin:0}
+footer a{min-height:40px;display:inline-flex;align-items:center}
+@media(max-width:680px){
+  :root{--text-base:16px;--text-h2:23px}
+  .wrap{width:min(var(--measure),calc(100% - 32px))}
+  .topnav{align-items:flex-start;flex-direction:column;gap:4px;padding-block:14px 10px}
+  .navlinks{width:100%;gap:0 2px}
+  .navlinks a{padding-inline:8px;font-size:13px}
+  .page-hero .wrap{padding-block:34px 30px}
+  .page-hero h1{font-size:32px;line-height:1.35}
+  .case-meta{margin-bottom:18px}
+  .score-band{gap:14px;margin-top:24px;padding-top:20px}
+  .total-score strong{font-size:46px}
+  .origin{width:100%;margin:6px 0 0}
+  .article-body{padding-block:24px 44px}
+  .content-section{margin-bottom:16px;padding:24px 20px}
+  .content-section h2{margin-bottom:16px;padding-bottom:12px}
+  .summary-section p:last-child{font-size:18px}
+  blockquote{margin:18px 0;padding:16px 18px}
+  th,td{padding:11px 12px}
+  .score-section>h2{padding:22px 20px 17px}
+  .coverage-note{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="topnav wrap" aria-label="站内导航">
+  <a class="brand" href="../index.html">FDE Casebook</a>
+  <div class="navlinks">
+    <a href="../index.html">榜单首页</a>
+    <a href="../leaderboard.html">完整榜单</a>
+    <a href="../standards.html">入选标准</a>
+    <a href="../guide.html">7 环节能力地图</a>
+    <a href="../certifications.html">证书栏目</a>
+    <a href="../job-market.html">招聘与市场</a>
+    <a href="../changelog.html">更新日志</a>
+  </div>
+</nav>
+<header class="page-hero">
+  <div class="wrap">
+    <p class="eyebrow">FDE Casebook · Field research</p>
+    <ul class="case-meta"><li>项目型</li><li>行业：B2B 销售分析 SaaS</li><li>模式：远程 FDE / 全栈交付</li><li>强项环节：②摸现场 ④数据与集成 ⑤开发交付 ⑥上线采用</li></ul>
+    <h1>FDE-031｜Ghazi Khan：B2B 赢单/丢单分析平台 AI 助手，demo 级原型六个月推上生产</h1>
+    <div class="score-band">
+      <div class="total-score"><strong>75</strong><span>/ 100</span></div>
+      <span class="grade grade-a">A 级</span>
+      <span class="rank">海外榜第 7</span>
+      <a class="origin" href="#original-excerpts">站内读原文摘录 ↓</a>
+    </div>
+  </div>
+</header>
+<main class="article-body wrap">
+  <article><section class="content-section intro">
+<ul class="source-meta">
+<li><strong>来源</strong>：Ghazi Khan，一手从业者自述，自述为 Forward Deployed Engineer for AI evaluation、Senior engineer 全栈负责；个人案例页约 2026-12-22 更新，页面未显示发布日期，项目期 2026-06 至 2026-12、12 月上线。原文：https://www.ghazikhan.in/case-studies/ask-tv-ai-analyst</li>
+<li><strong>可信度</strong>：一手从业者自述（作品集/获客页口径，文末带团队嵌入招揽）。客户与平台名未披露，全部数字为作者自报，未独立核验。</li>
+<li><strong>类型</strong>：项目型——demo 级 AI 原型生产化</li>
+<li><strong>分类</strong>：项目型 ｜ 行业：B2B 销售分析 SaaS ｜ 模式：远程 FDE / 全栈交付 ｜ 强项环节：②摸现场 ④数据与集成 ⑤开发交付 ⑥上线采用 ｜ 榜单评分：75 · A（海外榜第 7），见 <a href="../leaderboard.html">LEADERBOARD.md</a></li>
+</ul>
+</section><section class="content-section summary-section"><h2>一句话摘要</h2>
+<p>作者接手时，产品只是 GPT-4o 硬编码提示词、无流式、无置信信号、几乎无测试的 demo。六个月后，它带来源、带置信度，数字与用户已信任的产品界面一致，并推上生产。核心不是换更强模型，而是把计数、排名、周期解析全部移出模型，在代码里确定性计算；置信度由证据笔数计算，不问模型自评；系统慢先埋点归因，再处理阻塞调用与轮询。</p>
+</section><section class="content-section stage-section"><h2>全流程 7 环节拆解（只引来源真实讲到的）</h2>
+<h3>① 选场景</h3>
+<ul>
+<li>场景是 B2B 赢单/丢单分析平台内的 AI 助手，销售与客户成功团队用自然语言询问买家反馈。</li>
+<li>选场景过程与 ROI：来源未披露。</li>
+<li>作者 2026-06 接手时，它只是 demo 级原型：GPT-4o、提示词硬编码在源码、无流式、无置信信号、几乎无测试，只跑内部环境。</li>
+</ul>
+<h3>② 摸现场</h3>
+<ul>
+<li>第一个问题：demo 能跑，但不是产品。</li>
+<li>第二个问题：一次现场演示出现 403 秒请求，且没有分步计时，其中 97 秒无法归因。</li>
+<li>第三个问题：AI 答案与产品界面数字对不上。模型自己数行，不同运行还会选不同日期；用户会拿每个数字与已信任的界面比对。</li>
+</ul>
+<h3>③ 定方案</h3>
+<ul>
+<li>POC 边界与签字验收标准：来源未披露。</li>
+<li>文末四条规则是方法总结：数字在代码里算不在 LLM 里算；置信度由证据计算；路由规则先于分类器；fail-soft 设计。</li>
+</ul>
+<h3>④ 数据与集成</h3>
+<ul>
+<li>确定性模块按每个界面规则精确复刻计数、排名与周期解析。</li>
+<li>生成式导语在代码里校验，含答案外数字即丢弃。</li>
+<li>每条答案带来源与 Low / Medium / High 置信读数；置信度来自答案背后的交易笔数，不增加 AI 调用，也不改答案文本。来源清单与置信度同源。</li>
+<li>建议动作在模型运行前由代码按置信度放行或拦截。</li>
+<li>权限合规细节：来源未披露，仅知对抗测试覆盖跨项目访问。</li>
+</ul>
+<h3>⑤ 开发交付</h3>
+<ul>
+<li>403 秒根因不在模型：async 处理器里的阻塞调用饿死单事件循环，UI 每 2 秒轮询进度，单请求内出现 165 次轮询，轮询延迟中位由 1.4 秒涨到 6.5 秒。</li>
+<li>解法是每节点、每依赖自动计时，加缓存、普通处理器、全程超时与链式轮询。</li>
+<li>SSE 流式贯穿前端、API 与 Python NLP 服务；半成品表格与未闭合代码围栏扣住不渲染，并用心跳保活。</li>
+<li>提示词移入托管版本库并按环境分标签，测试改动碰不到客户所见版本。</li>
+<li>测试套件从寥寥几个涨到 2,200 多个。</li>
+<li>路由小模型先在标注集上测：候选模型 26 题只对 9 题，遂不用。模型为 Claude Sonnet + Haiku 带 fallback，作者自报。</li>
+</ul>
+<h3>⑥ 上线采用</h3>
+<ul>
+<li>QA/UAT 工单解决 45 多个，多数是 AI 与界面数字不一致类。</li>
+<li>客户侧测试者跑 13 个对抗探针，覆盖提示注入、系统提示提取、个人数据提取、假前提与跨项目访问，全部通过；另有 6 个发现，作者称 2 天内修复。</li>
+<li>生产上线暴露低环境藏住的问题：未锁定依赖、区域错误、安全 pin 打坏向量库客户端、API key 错误。每项写根因记录与持久修复，部署顺序设计为任一顺序都安全。</li>
+<li>培训与组织阻力：来源未披露。</li>
+</ul>
+<h3>⑦ 迭代扩单</h3>
+<ul>
+<li>续费、扩单与采用度量：来源未披露。</li>
+<li>只讲到 2026-12 上线，六个月约 290 个 PR、跨四个仓库，作者自报。</li>
+</ul>
+</section><section class="content-section"><h2>关键数字（全部为作者自报，未独立核验）</h2>
+<ul>
+<li>最差请求 403 秒，其中 97 秒无归因；单请求 165 次轮询，轮询延迟中位 1.4 秒→6.5 秒。</li>
+<li>测试 2,200 多个；QA/UAT 工单 45 多个。</li>
+<li>对抗探针 13/13 通过，另有 6 个发现、2 天修复。</li>
+<li>路由候选模型在标注集上 9/26。</li>
+<li>六个月约 290 个 PR、跨四个仓库。</li>
+</ul>
+</section><section class="content-section"><h2>对入行者的启示</h2>
+<ul>
+<li><strong>数字全移出模型</strong>：计数、排名、周期在代码里算，模型只写句子；导语含答案外数字直接丢弃。</li>
+<li><strong>置信度由证据算</strong>：不问模型有多自信，用证据笔数计算，并让来源清单与置信度同源。</li>
+<li><strong>系统慢先埋点再怪模型</strong>：403 秒的根因是阻塞调用与轮询，不是模型本身。</li>
+<li><strong>便宜模型先过标注集</strong>：26 题只对 9 题就否决，不靠感觉换模型。</li>
+</ul>
+</section><section class="content-section verdict-section"><h2>verdict</h2>
+<p><strong>学。</strong> 理由：困难密度高且全是生产级真问题，解法成体系，是“demo 不是产品”的一份完整工程清单。短板是作品集/获客页口径，客户未具名，选场景、ROI、POC 验收、培训采用、续费扩单均未披露，数字全为自报。按工程打法读，别按商业战绩读。</p>
+<p><a id="original-excerpts"></a></p>
+</section><section class="content-section excerpt-section"><h2>原文摘录（站内可读）</h2>
+<blockquote>
+<p><strong>原文要点（归纳）</strong>：数字在代码里算，不在 LLM 里算；模型负责表达，确定性模块负责计数、排名与周期。</p>
+<p><strong>原文要点（归纳）</strong>：置信度由答案背后的证据计算，不让模型自评；来源清单与置信度来自同一份证据。</p>
+<p><strong>原文要点（归纳）</strong>：403 秒请求先靠分步计时归因，根因是阻塞调用饿死事件循环与高频轮询，而不是模型。</p>
+</blockquote>
+<p><em>摘录说明：以上为要点归纳；完整原文见 https://www.ghazikhan.in/case-studies/ask-tv-ai-analyst 。全部数字为作者自报，未独立核验。</em></p>
+</section><section class="content-section score-section"><h2>评分与维度分析（总分 75 · A 级，海外榜第 7）</h2>
+<div class="table-scroll" tabindex="0"><table class="score-table">
+<thead>
+<tr>
+<th>维度</th>
+<th>分数</th>
+<th>分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源可信度</td>
+<td>22/30</td>
+<td>作者具名一手复盘；作品集/获客页口径，客户未具名，数字全为自报</td>
+</tr>
+<tr>
+<td>流程完整度</td>
+<td>16/25</td>
+<td>摸现场、集成、开发、上线较实；选场景、验收、采用与扩单空白</td>
+</tr>
+<tr>
+<td>困难与解法密度</td>
+<td>18/20</td>
+<td>数字不一致、403 秒、误路由、生产连环问题均有对应解法</td>
+</tr>
+<tr>
+<td>数字可核验性</td>
+<td>9/15</td>
+<td>计数具体且口径清楚；无第三方核验、收入与采用数据</td>
+</tr>
+<tr>
+<td>可迁移性</td>
+<td>10/10</td>
+<td>数字移出模型、证据置信、先埋点、标注集否决均可直接照做</td>
+</tr>
+</tbody>
+</table></div>
+<p class="coverage-note"><strong>7 环节覆盖分析</strong>：①选场景 ◐ ②摸现场 ● ③定方案 ◐ ④数据与集成 ● ⑤开发交付 ● ⑥上线采用 ◐ ⑦迭代扩单 ○</p>
+<hr />
+<p><em>本文为公开来源的学习拆解，归纳自 Ghazi Khan 约 2026-12-22 更新的一手案例页；引文均为要点归纳并注明出处。原文未写的内容已标明未披露，请以原文为准。</em></p></section></article>
+</main>
+<footer><div class="wrap"><p>FDE Casebook · 本页由仓库 Markdown 自动生成，GitHub 仅作源码仓库。维护：Bruce Cao（<a href="https://x.com/sycbruce">@sycbruce</a>）</p></div></footer>
+</body>
+</html>
